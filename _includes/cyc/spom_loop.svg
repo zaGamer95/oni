@@ -1,0 +1,57 @@
+<svg class="cyc-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-label="전해조 · 수소 발전기 전력 고리" font-family="Noto Sans KR, sans-serif">
+<defs>
+<marker id="ah-spom_loop-loop" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7fd36b"/></marker>
+<marker id="ah-spom_loop-out" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#f6c445"/></marker>
+<marker id="ah-spom_loop-in" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#60d4e8"/></marker>
+</defs>
+<rect width="900" height="420" fill="#11131f"/>
+<text x="380" y="215" fill="#7fd36b" font-size="20" font-weight="700" text-anchor="middle">순 +280~740 W</text>
+<text x="380" y="233" fill="#a9b0d0" font-size="12" text-anchor="middle">펌프 수에 따라</text>
+<path d="M428.198 116.19 L586.789 268.172" fill="none" stroke="#7fd36b" stroke-width="4" marker-end="url(#ah-spom_loop-loop)"/>
+<path d="M574 300 L186 300" fill="none" stroke="#7fd36b" stroke-width="4" marker-end="url(#ah-spom_loop-loop)"/>
+<path d="M173.211 268.172 L331.802 116.19" fill="none" stroke="#7fd36b" stroke-width="4" marker-end="url(#ah-spom_loop-loop)"/>
+<path d="M145.971 78.3582 L334.029 71.6418" fill="none" stroke="#60d4e8" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#ah-spom_loop-in)"/>
+<path d="M425.971 71.6418 L614.029 78.3582" fill="none" stroke="#f6c445" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#ah-spom_loop-out)"/>
+<path d="M666 300 L784 300" fill="none" stroke="#f6c445" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#ah-spom_loop-out)"/>
+<circle cx="380" cy="70" r="38" fill="#262b45" stroke="#7fd36b" stroke-width="2.5"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Electrolyzer.png" x="350" y="40" width="60" height="60"/>
+<text x="380" y="126" fill="#e9ecf8" font-size="14" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">전해조</text>
+<text x="380" y="141" fill="#a9b0d0" font-size="11" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Electrolyzer</text>
+<circle cx="620" cy="300" r="38" fill="#262b45" stroke="#7fd36b" stroke-width="2.5"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Hydrogen.png" x="590" y="270" width="60" height="60"/>
+<text x="620" y="356" fill="#e9ecf8" font-size="14" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">수소 기체</text>
+<text x="620" y="371" fill="#a9b0d0" font-size="11" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Hydrogen Gas</text>
+<circle cx="140" cy="300" r="38" fill="#262b45" stroke="#7fd36b" stroke-width="2.5"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Hydrogen_Generator.png" x="110" y="270" width="60" height="60"/>
+<text x="140" y="356" fill="#e9ecf8" font-size="14" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">수소 발전기</text>
+<text x="140" y="371" fill="#a9b0d0" font-size="11" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Hydrogen Generator</text>
+<circle cx="100" cy="80" r="38" fill="#1f3440" stroke="#60d4e8" stroke-width="2.5" stroke-dasharray="5 4"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Water.png" x="70" y="50" width="60" height="60"/>
+<text x="100" y="136" fill="#e9ecf8" font-size="14" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">물</text>
+<text x="100" y="151" fill="#a9b0d0" font-size="11" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Water</text>
+<circle cx="660" cy="80" r="38" fill="#3a3424" stroke="#f6c445" stroke-width="2.5" stroke-dasharray="5 4"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Oxygen.png" x="630" y="50" width="60" height="60"/>
+<text x="660" y="136" fill="#e9ecf8" font-size="14" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">산소</text>
+<text x="660" y="151" fill="#a9b0d0" font-size="11" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Oxygen</text>
+<circle cx="830" cy="300" r="38" fill="#3a3424" stroke="#f6c445" stroke-width="2.5" stroke-dasharray="5 4"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Wire.png" x="800" y="270" width="60" height="60"/>
+<text x="830" y="356" fill="#e9ecf8" font-size="14" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">남는 전력</text>
+<text x="830" y="371" fill="#a9b0d0" font-size="11" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Power</text>
+<rect x="473.593" y="180.681" width="67.8" height="23" rx="6" fill="#11131f" stroke="#7fd36b" stroke-width="1.2"/>
+<text x="507.493" y="196.681" fill="#7fd36b" font-size="12.5" font-weight="700" text-anchor="middle">112 g/s</text>
+<rect x="340.5" y="288.5" width="79" height="23" rx="6" fill="#11131f" stroke="#7fd36b" stroke-width="1.2"/>
+<text x="380" y="304.5" fill="#7fd36b" font-size="12.5" font-weight="700" text-anchor="middle">896 W어치</text>
+<rect x="201.907" y="180.681" width="101.2" height="23" rx="6" fill="#11131f" stroke="#7fd36b" stroke-width="1.2"/>
+<text x="252.507" y="196.681" fill="#7fd36b" font-size="12.5" font-weight="700" text-anchor="middle">120 W + 펌프</text>
+<rect x="209.8" y="63.5" width="60.4" height="23" rx="6" fill="#11131f" stroke="#60d4e8" stroke-width="1.2"/>
+<text x="240" y="79.5" fill="#60d4e8" font-size="12.5" font-weight="700" text-anchor="middle">1 kg/s</text>
+<rect x="457.4" y="63.5" width="125.2" height="23" rx="6" fill="#11131f" stroke="#f6c445" stroke-width="1.2"/>
+<text x="520" y="79.5" fill="#f6c445" font-size="12.5" font-weight="700" text-anchor="middle">888 g/s = 8.9명</text>
+<line x1="14" y1="402" x2="36" y2="402" stroke="#7fd36b" stroke-width="3"/>
+<text x="42" y="406" fill="#a9b0d0" font-size="11.5">고리</text>
+<line x1="124" y1="402" x2="146" y2="402" stroke="#60d4e8" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="152" y="406" fill="#a9b0d0" font-size="11.5">밖에서 넣음</text>
+<line x1="234" y1="402" x2="256" y2="402" stroke="#f6c445" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="262" y="406" fill="#a9b0d0" font-size="11.5">남는 것</text>
+<text x="888" y="408" fill="#6c7397" font-size="10.5" text-anchor="end">전해조 1대 (물 1 kg/s) 기준 · 아이콘 © Klei Entertainment</text>
+</svg>
