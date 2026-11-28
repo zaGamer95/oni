@@ -1,19 +1,19 @@
 ---
-title: "선순환 고리: 동식물이 서로 먹여 살리는 구조"
-nav_title: 선순환 고리 (동식물)
+title: "선순환 고리: 동식물·건물이 서로 먹여 살리는 구조"
+nav_title: 선순환 고리
 nav_order: 23.1
 nav_num: "23-1"
 nav_group: ref
 nav_parent: sustainability
 dlc: spaced-out
 permalink: /guide/sustainability/cycles/
-description: 동물이 식물을 먹고, 그 동물의 배설물이 다시 식물 비료가 되는 고리. 먹는 것보다 더 나오면 키울수록 남습니다. GCFungus 이슬내리개 영상의 고리와, 같은 원리로 짤 수 있는 고리 3개.
+description: 동물이 식물을 먹고, 그 동물의 배설물이 다시 식물 비료가 되는 고리. 먹는 것보다 더 나오면 키울수록 남습니다. GCFungus 이슬내리개 영상의 고리, 같은 원리의 동식물 고리, 건물이 낀 고리, 닫히지 않는 고리까지.
 ---
 
 * 목차
 {:toc}
 
-> **선순환 고리 = 동물이 식물을 먹고, 그 배설물이 다시 그 식물의 비료.** 고리를 한 바퀴 돌았을 때 남는 게 있으면 크게 늘려도 됩니다. 수치는 공식 위키 (2026-11-28 확인). 툴팁과 다르면 툴팁이 맞습니다.
+> **선순환 고리 = 한 단계의 출력이 다음 단계의 입력이 되어 한 바퀴 돌아오는 구조.** 동물·식물·건물·복제체 모두 고리의 한 칸이 될 수 있습니다. 고리를 한 바퀴 돌았을 때 남는 게 있으면 크게 늘려도 됩니다. 수치는 공식 위키 (2026-11-28 확인). 툴팁과 다르면 툴팁이 맞습니다.
 {: .tip}
 
 {: .ico-grid}
@@ -21,6 +21,10 @@ description: 동물이 식물을 먹고, 그 동물의 배설물이 다시 식�
 - {% include i.html n="Megafrond" %} **+ 메가프론드** 남는 염소로 식량
 - {% include i.html n="Lumb" %} **럼브 고리** 선사 팩 · 전력
 - {% include i.html n="Pip" %} **잎람쥐 고리** 기본 게임 · 목재
+- {% include i.html n="Ethanol_Distiller" %} **에탄올 발전** 건물 · +1,040 W
+- {% include i.html n="Lavatory" %} **화장실 물** 건물 · 물이 늘어남
+- {% include i.html n="Electrolyzer" %} **SPOM 전력** 건물 · 산소 + 전력
+- {% include i.html n="Puft" %} **헐떡이 산소** 반쯤 닫힘
 
 ## 1. 영상의 고리: 이슬내리개 · 다틀 · 레크스
 
@@ -154,17 +158,118 @@ description: 동물이 식물을 먹고, 그 동물의 배설물이 다시 식�
 
 </details>
 
-### 고리 한눈에
+## 4. 건물이 낀 고리
 
-| 고리 | DLC | 남는 것 | 밖에서 넣는 것 | 사이트 |
-|---|---|---|---|---|
-| {% include i.html n="Rhex" %} 이슬내리개 · 다틀 · 레크스 | 선사 | 코사리, 표백석, 염소, 깃털 섬유 | 처음 염수 얼음 조금 | 위 1장 |
-| {% include i.html n="Megafrond" %} + 메가프론드 | 선사 | 식량 (낟알) | 없음 | 위 2장 |
-| {% include i.html n="Lumb" %} 럼브 · 오바그로 | 선사 | 전력 480 W (또는 산소) | 물 15 kg/사이클 | 위 3장 |
-| {% include i.html n="Pip" %} 잎람쥐 · 수목 나무 | 기본 | 목재 | 오염된 물 70 kg | 위 3장 |
-| {% include i.html n="Beakon" %} 스타나클 · 비콘 · 연통산호 | 수중 | 산소 | 코퀴나 또는 인광석, 소금물 | [사례 1-2]({{ '/guide/case/terrania-1/persephazon/cycle-160/' | relative_url }}) |
-| {% include i.html n="Gassy_Moo" %} 가스질 음메 · 가스풀 | 기본 | 천연가스, 코사리 50 kg/사이클 | 액체 염소 500 g/그루 | 다틀 염소를 −34.6°C 아래로 식혀 쓰면 이어짐 |
-| {% include i.html n="Glossy_Drecko" %} 번질한 기끌이 · 끼니나무 | 기본 | 플라스틱, 인광석 | 흙 (닫히지 않음) | [기끌이 목장]({{ '/guide/case/terrania-1/drecko-ranch/' | relative_url }}) |
+건물도 고리의 한 칸입니다. 건물은 전력을 먹으니 **전력까지 셈해서 남아야** 선순환입니다.
 
-> **W 판에 쓰려면.** 선사 팩 고리는 클러스터에 **깃털 생물군계**나 럼브가 있어야 씨앗·알을 얻습니다. Terrania에 있는지는 아직 확인 안 함. 세이브 파일을 주시면 찾아 드립니다.
+### 수목 나무 에탄올 발전 (기본 게임)
+
+<div class="cyc-wrap" markdown="0">{% include cyc/ethanol_loop.svg %}</div>
+
+{: .ico-grid}
+- {% include i.html n="Petroleum_Generator" %} **순 +1,040 W** 증류기 1대당 +260 W
+- {% include i.html n="Arbor_Tree" %} **나무 7.2그루** 증류기 1대에 1.8그루
+- {% include i.html n="Lavatory" %} **화장실 8회분 보충** 오염된 물 54 kg
+- {% include i.html n="Compost" %} **흙은 퇴비 1.2개** 오염된 흙은 많이 남음
+
+<details class="nums" markdown="1">
+<summary>에탄올 고리 수치 (석유 발전기 1대)</summary>
+
+| 단계 | 수치 | 근거 |
+|---|---|---|
+| 석유 발전기 | 에탄올 2 kg/s → **2,000 W**, 오염된 물 750 g/s (450 kg/사이클), 이산화탄소 500 g/s | 위키 Petroleum Generator |
+| 에탄올 증류기 ×4 | 대당 목재 1 kg/s → 에탄올 500 g/s + 오염된 흙 333 g/s + 이산화탄소 167 g/s, **240 W** | 위키 Ethanol Distiller |
+| 수목 나무 | 길들이면 목재 333 kg/사이클 (복제체 수확) → 증류기 1대에 1.8그루, 4대에 **7.2그루** | 위키 Arbor Tree |
+| 나무 비료 | 그루당 흙 10 kg + 오염된 물 70 kg → 7.2그루에 흙 72 kg + 오염된 물 504 kg | 위키 Arbor Tree |
+| 오염된 물 수지 | 발전기 450 kg − 나무 504 kg = **−54 kg/사이클** → 화장실 오염된 물로 보충 (1회 11.7 kg) | 계산 |
+| 흙 수지 | 증류기 오염된 흙 800 kg/사이클 → 퇴비 1.2개(개당 60 kg/사이클)로 72 kg만 흙으로. 나머지 약 730 kg은 남음 | 위키 Compost |
+| 전력 수지 | 2,000 − 4 × 240 = **+1,040 W** (전력제어스테이션 (Power Control Station) 튠업이면 +2,040 W) | 위키 Ethanol Distiller |
+| 남는 것 | 이산화탄소 약 700 kg/사이클 → 미끌이 35마리분 또는 탄소 스키머 | 위키 Slickster |
+
+</details>
+
+### 화장실 · 물 체 물 고리 (복제체가 한 칸)
+
+<div class="cyc-wrap" markdown="0">{% include cyc/toilet_loop.svg %}</div>
+
+> **화장실은 넣은 물보다 많이 냅니다.** 물 5 kg → 오염된 물 11.7 kg. 물 체로 거르면 1회에 물이 6.7 kg씩 늘어납니다. 복제체 8명이면 사이클당 약 54 kg. 위 에탄올 고리의 부족분과 같은 양입니다.
+{: .tip}
+
+<details class="nums" markdown="1">
+<summary>화장실 고리 수치</summary>
+
+| 단계 | 수치 | 근거 |
+|---|---|---|
+| 화장실 (Lavatory) | 1회 물 5 kg → 오염된 물 11.7 kg (37°C) | 위키 Lavatory |
+| 물 체 (Water Sieve) | 오염된 물 5 kg/s + 모래 1 kg/s → 물 5 kg/s + 오염된 흙 200 g/s, 120 W | 위키 Water Sieve |
+| 1회 수지 | 물 +6.7 kg, 모래 −2.3 kg, 오염된 흙 +0.5 kg | 계산 |
+| 주의 | 오염된 물에 식중독 세균. 물 체를 거치면 세균은 그대로 → 염소방이나 고온으로 소독 | 위키 Lavatory |
+
+</details>
+
+### 전해조 · 수소 발전기 (SPOM)
+
+<div class="cyc-wrap" markdown="0">{% include cyc/spom_loop.svg %}</div>
+
+전해조가 만든 수소로 수소 발전기를 돌려, 전해조와 펌프 전력을 스스로 댑니다. 물은 밖에서 넣어야 하니 **전력만 닫힌 고리**. 설계는 [발전소]({{ '/guide/core-base/power/' | relative_url }})와 [SPOM 설계]({{ '/guide/sustainability/' | relative_url }}#산소-spom) 참고.
+
+<details class="nums" markdown="1">
+<summary>SPOM 수치 (전해조 1대)</summary>
+
+| 단계 | 수치 | 근거 |
+|---|---|---|
+| 전해조 | 물 1 kg/s → 산소 888 g/s + 수소 112 g/s, 120 W, 70°C | 위키 Electrolyzer |
+| 수소 발전기 | 수소 100 g/s → 800 W → 112 g/s면 896 W | 위키 Hydrogen Generator |
+| 순 전력 | 물 1 kg/s당 **+280~740 W** (펌프 수에 따라) | 위키 Hydrogen Generator |
+| 산소 | 888 g/s = 복제체 약 8.9명분 | 위키 Electrolyzer |
+| 물 | 복제체 1명분 산소에 물 67.5 kg/사이클 | 위키 Electrolyzer |
+
+</details>
+
+### 헐떡이 · 조류 추출기 (반쯤 닫힘)
+
+<div class="cyc-wrap" markdown="0">{% include cyc/puft_loop.svg %}</div>
+
+오염된 물이 기체로 날아가며 생기는 오염된 산소를 헐떡이 (Puft)가 먹고 는지렁이 (Slime)를 냅니다. 조류 추출기가 다시 오염된 물을 돌려주지만 **양이 모자라** 음눈 (Morb) 같은 다른 오염된 산소가 필요합니다. 생활구역 오염된 산소 청소 + 산소 약간.
+
+<details class="nums" markdown="1">
+<summary>헐떡이 고리 수치</summary>
+
+| 단계 | 수치 | 근거 |
+|---|---|---|
+| 헐떡이 | 오염된 산소를 마시고 95%를 는지렁이로. 7.5마리 ≈ 오염된 산소 375 kg → 는지렁이 360 kg/사이클 | 위키 Puft, Algae Distiller |
+| 조류 추출기 | 는지렁이 600 g/s → 조류 200 g/s + 오염된 물 400 g/s. 360 kg이면 조류 120 kg + 오염된 물 240 kg | 위키 Algae Distiller |
+| 조류 → 산소 | 산소 확산기로 산소 110 kg (조류 테라리움이면 160 kg, 테라리움 7개) | 위키 Algae Distiller |
+| 모자람 | 오염된 물 240 kg이 다 날아가도 375 kg에 135 kg 모자람. 헐떡이 1마리당 음눈 약 4.2마리 | 위키 Puft |
+| 주의 | 오염된 물이 날아가는 속도가 느려 넓은 수면이 필요 | 위키 Puft |
+
+</details>
+
+## 5. 고리 한눈에
+
+{: .ico-grid}
+- **닫힘** 한 바퀴 돌고 남음
+- **반쯤** 하나를 밖에서 계속 넣음
+- **안 닫힘** 고리처럼 보여도 줄어듦
+
+| 고리 | DLC | 판정 | 남는 것 | 밖에서 넣는 것 | 더 보기 |
+|---|---|---|---|---|---|
+| {% include i.html n="Rhex" %} 이슬내리개 · 다틀 · 레크스 | 선사 | 닫힘 | 코사리, 표백석, 염소, 깃털 섬유 | 처음 염수 얼음 조금 | 1장 |
+| {% include i.html n="Megafrond" %} + 메가프론드 | 선사 | 닫힘 (미검증) | 식량 (낟알) | 없음 | 2장 |
+| {% include i.html n="Ethanol_Distiller" %} 수목 나무 에탄올 발전 | 기본 | 닫힘 | 전력 +1,040 W, 오염된 흙, 이산화탄소 | 오염된 물 54 kg (화장실) | 4장 |
+| {% include i.html n="Lavatory" %} 화장실 · 물 체 | 기본 | 닫힘 | 물 +6.7 kg/회 | 모래 | 4장 |
+| {% include i.html n="Pip" %} 잎람쥐 · 수목 나무 | 기본 | 반쯤 | 목재 | 오염된 물 70 kg/그루 | 3장 |
+| {% include i.html n="Pip" %} 잎람쥐 · 끼니나무 | 기본 | 반쯤 | 식량 | 없음 (잎람쥐 1마리 = 끼니나무 2그루 흙). 잎람쥐 먹이는 따로 | 위키 Pip |
+| {% include i.html n="Lumb" %} 럼브 · 오바그로 · 이탄 연소기 | 선사 | 반쯤 | 전력 480 W (또는 산소) | 물 15 kg/사이클 | 3장 |
+| {% include i.html n="Electrolyzer" %} 전해조 · 수소 발전기 | 기본 | 반쯤 (전력만) | 산소, 전력 | 물 1 kg/s | 4장 |
+| {% include i.html n="Puft" %} 헐떡이 · 조류 추출기 | 기본 | 반쯤 | 산소 약간 | 오염된 산소 135 kg | 4장 |
+| {% include i.html n="Beakon" %} 스타나클 · 비콘 · 연통산호 | 수중 | 반쯤 | 산소 | 코퀴나 또는 인광석, 소금물 | [사례 1-2]({{ '/guide/case/terrania-1/persephazon/cycle-160/' | relative_url }}) |
+| {% include i.html n="Gassy_Moo" %} 가스질 음메 · 가스풀 | 기본 | 반쯤 | 천연가스 10 kg, 코사리 50 kg/사이클 | 액체 염소 500 g/그루, 빛 | 다틀 염소를 −34.6°C 아래로 식히면 이어짐 |
+| {% include i.html n="Fertilizer_Synthesizer" %} 비료 합성기 + 잎람쥐·기끌이·화장실 | 기본 | 반쯤 | 비료 72 kg, 천연가스 → 88 W | 잎람쥐 2마리(흙), 기끌이 1.6마리(인광석), 화장실 2회 | 위키 Fertilizer Synthesizer |
+| {% include i.html n="Spigot_Seal" %} 스피곳물범 → 에탄올 → 플룸 스쿼시 | 서리 | 반쯤 | 식량, 수지 (Tallow) | 봉봉나무 꿀(눈 100 kg/그루) | 물범 1마리 에탄올 40 kg/사이클 |
+| {% include i.html n="Glossy_Drecko" %} 번질한 기끌이 · 끼니나무 | 기본 | 안 닫힘 | 플라스틱, 인광석 | 흙 | [기끌이 목장]({{ '/guide/case/terrania-1/drecko-ranch/' | relative_url }}) |
+| {% include i.html n="Slickster" %} 미끌이 → 원유 → 석유 발전기 | 기본 | 안 닫힘 (6%) | — | 석유 대부분 | 발전기 이산화탄소 → 미끌이 15마리 → 연료 약 1/16만 돌아옴 |
+| {% include i.html n="Squeaky_Puft" %} 찍찍거리는 헐떡이 ↔ 표백석 | 기본 | 안 닫힘 | 표백석 (지오튜너 연료) | 염소 | 염소 → 표백석 95%, 표백석은 다시 염소로 승화 |
+
+> **W 판에 쓰려면.** 선사 팩 고리는 클러스터에 **깃털 생물군계**나 럼브가 있어야 씨앗·알을 얻습니다. Terrania에 있는지는 아직 확인 안 함. 기본 게임 고리(에탄올·화장실·SPOM)는 바로 쓸 수 있고, W의 8명 화장실이 에탄올 고리 부족분을 딱 채웁니다.
 {: .tip}
