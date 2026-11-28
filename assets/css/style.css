@@ -635,3 +635,7 @@ img.img-missing { display: none; }
 /* 한영 병행 표기: "한글 (English)"의 영어 부분을 main.js가 .en 으로 감쌈 */
 .prose .en { font-size: .82em; font-weight: 500; color: var(--oxygen); opacity: .9; white-space: nowrap; }
 .prose strong .en { color: #bfeef7; }
+
+/* 선순환 고리 도식 (_tools/cycle) */
+.cyc-wrap { overflow-x: auto; margin: 14px 0 6px; border: 3px solid #3d5a35; border-radius: 12px; background: #11131f; }
+.cyc-wrap svg { display: block; min-width: 640px; width: 100%; height: auto; }
