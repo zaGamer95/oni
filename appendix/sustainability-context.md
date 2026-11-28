@@ -477,7 +477,8 @@ W는 **Spaced Out! + 서리 행성 팩 + 바이오닉 부스터 팩 + 선사 행
 | Spigot Seal | 서리 | −75~10°C | Bonbon Tree 꿀 또는 설탕 | **에탄올** (설탕 1 kg → 1.3 kg) | Plume Squash·오물오물 싹 관개, 석유 발전기 연료. 죽으면 우지 50 kg |
 | Bammoth | 서리 | 30~70°C | Plume Squash 식물 | 배설물, 고기 14개 | 큰 고기원 |
 | Lumb / Blum Lumb | 선사 | 20~70°C | Ovagro Fig 등 열매 | 이탄(Peat) / 조류 | 이탄 → 이탄 연소기 |
-| Dartle | 선사 | −40~20°C | Dewdrip | 표백석·염소 | Megafrond 방의 염소 공급 |
+| Dartle | 선사 | −40~20°C | Dewdrip 1개/사이클 (이슬내리개 2그루) | 표백석 10 kg + 염소 10 kg/사이클 (칸 2 kg 미만일 때) | Megafrond 방의 염소 공급, Rhex 먹이 |
+| Rhex | 선사 | 추위에 강함 | 다틀 1마리/사이클 (살아 있는 먹이) | 염수 얼음 128 kg/사이클 (고기면 64 kg), 깃털 섬유 | Dew Dripper 12.8그루 비료 |
 | Jawbo | 선사 | 0~60°C | 드럽치 등 물고기 | 필레 12개 | 물고기 목장 위 단계 |
 | Blowter | 수중 | 0~60°C | 물이파리(Waterweed) 상추 | **산소** (물속 복제체가 숨 쉼) | 수중 작업용 |
 | Beakon | 수중 | 0~60°C | 인회석 10 kg/사이클(물고기 사료 공급기 가능), Starnacle | 석회 5 kg/사이클, 행복할 때 빛 5,000 lux | Flue Coral 비료+빛. 1마리당 8칸, 수면 위 산소 2 kg+이면 숨쉬기 버프(번식 4.5배, 산소 15~18 kg/회) |
@@ -499,6 +500,15 @@ W는 **Spaced Out! + 서리 행성 팩 + 바이오닉 부스터 팩 + 선사 행
 | 벽 화분 · 넓은 수경 재배 타일 | 수중 | 벽/바닥 겸용 | 수중 작물 |
 | 가황기 (Vulcanizer) | 수중 | 480 W, 라텍스 → 고무, CO₂ 50 g/s | 고무 개스킷 (플라스틱 대신) |
 | 호흡 스테이션 (Breathing Station) | 수중 | 기체 파이프 산소 공급 | 물속 작업 |
+
+### 12-3b. 선순환 고리 (2026-11-28, 페이지 /guide/sustainability/cycles/)
+
+| 고리 | 기준 | 남는 것 |
+|---|---|---|
+| 이슬내리개(Dew Dripper, 염수 얼음 10 kg/사이클, 2사이클에 Dewdrip 1개, −35~5°C, 0.25~2 kg) · Dartle · Rhex | Rhex 1 = 이슬내리개 12.8 = Dewdrip 6.4/사이클, Dartle 1.33(영상)~3(위키 번식)마리 | Dewdrip 3.4~5.1개 → 코사리 34~51 kg (2개→20 kg) |
+| + Megafrond (같은 −30°C 염소방, 0.5~2 kg) | Dartle 6.4마리 → 염소 64 kg → Megafrond 54 kg/그루 | 약 1.2그루, 서리빵 기준 ~1,900 kcal/사이클 (미검증 설계) |
+| Lumb · Ovagro Node · 이탄 연소기 | 럼브 3 = 이탄 600 kg = 480 W, 물 135 in / 오염된 물 120 out | 전력, 물 +15 kg/사이클 보충 |
+| 잎람쥐(Pip) · 수목 나무(Arbor Tree) | 나무 1 = 잎람쥐 12.3마리분, 잎람쥐 1 = 나무 2그루 흙 | 목재 (오염된 물 70 kg/그루 투입) |
 
 ### 12-4. 바이오닉 복제체 (Bionic Booster Pack)
 
