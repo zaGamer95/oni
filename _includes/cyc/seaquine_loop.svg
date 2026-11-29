@@ -1,0 +1,88 @@
+<svg class="cyc-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 640" role="img" aria-label="시콰인 · 클램펌 · 어람쥐 고리" font-family="Noto Sans KR, sans-serif">
+<defs>
+<marker id="ah-seaquine_loop-loop" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#7fd36b"/></marker>
+<marker id="ah-seaquine_loop-out" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#f6c445"/></marker>
+<marker id="ah-seaquine_loop-in" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#60d4e8"/></marker>
+</defs>
+<rect width="940" height="640" fill="#11131f"/>
+<text x="420" y="270" fill="#7fd36b" font-size="20" font-weight="700" text-anchor="middle">시콰인 2마리</text>
+<text x="420" y="288" fill="#a9b0d0" font-size="12" text-anchor="middle">클램펌 1그루</text>
+<path d="M465.033 79.3819 L614.967 110.618" fill="none" stroke="#7fd36b" stroke-width="4" marker-end="url(#ah-seaquine_loop-loop)"/>
+<path d="M687.429 188.572 L722.916 277.29" fill="none" stroke="#7fd36b" stroke-width="4" marker-end="url(#ah-seaquine_loop-loop)"/>
+<path d="M689.908 361.744 L595.338 440.552" fill="none" stroke="#7fd36b" stroke-width="4" marker-end="url(#ah-seaquine_loop-loop)"/>
+<path d="M514 470 L346 470" fill="none" stroke="#7fd36b" stroke-width="4" marker-end="url(#ah-seaquine_loop-loop)"/>
+<path d="M265.507 439.565 L179.376 363.567" fill="none" stroke="#7fd36b" stroke-width="4" marker-end="url(#ah-seaquine_loop-loop)"/>
+<path d="M143.218 275.94 L168.525 191.583" fill="none" stroke="#7fd36b" stroke-width="4" marker-end="url(#ah-seaquine_loop-loop)"/>
+<path d="M234.95 110.228 L375.05 79.7718" fill="none" stroke="#7fd36b" stroke-width="4" marker-end="url(#ah-seaquine_loop-loop)"/>
+<path d="M769.243 284.491 L836.036 203.385" fill="none" stroke="#f6c445" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#ah-seaquine_loop-out)"/>
+<path d="M605.033 479.382 L754.967 510.618" fill="none" stroke="#f6c445" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#ah-seaquine_loop-out)"/>
+<path d="M255.515 481.707 L154.485 508.293" fill="none" stroke="#f6c445" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#ah-seaquine_loop-out)"/>
+<circle cx="420" cy="70" r="38" fill="#262b45" stroke="#7fd36b" stroke-width="2.5"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Sand.png" x="390" y="40" width="60" height="60"/>
+<text x="420" y="126" fill="#e9ecf8" font-size="14" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">모래</text>
+<text x="420" y="141" fill="#a9b0d0" font-size="11" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Sand</text>
+<circle cx="660" cy="120" r="38" fill="#262b45" stroke="#7fd36b" stroke-width="2.5"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Clampum.png" x="630" y="90" width="60" height="60"/>
+<text x="660" y="176" fill="#e9ecf8" font-size="14" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">클램펌</text>
+<text x="660" y="191" fill="#a9b0d0" font-size="11" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Clampum</text>
+<circle cx="740" cy="320" r="38" fill="#262b45" stroke="#7fd36b" stroke-width="2.5"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Seaquine.png" x="710" y="290" width="60" height="60"/>
+<text x="740" y="376" fill="#e9ecf8" font-size="14" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">시콰인 ×2</text>
+<text x="740" y="391" fill="#a9b0d0" font-size="11" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Seaquine</text>
+<circle cx="560" cy="470" r="38" fill="#262b45" stroke="#7fd36b" stroke-width="2.5"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Gleaner.png" x="530" y="440" width="60" height="60"/>
+<text x="560" y="526" fill="#e9ecf8" font-size="14" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">글리너</text>
+<text x="560" y="541" fill="#a9b0d0" font-size="11" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Gleaner</text>
+<circle cx="300" cy="470" r="38" fill="#262b45" stroke="#7fd36b" stroke-width="2.5"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Caviar.png" x="270" y="440" width="60" height="60"/>
+<text x="300" y="526" fill="#e9ecf8" font-size="14" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">캐비아</text>
+<text x="300" y="541" fill="#a9b0d0" font-size="11" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Caviar</text>
+<circle cx="130" cy="320" r="38" fill="#262b45" stroke="#7fd36b" stroke-width="2.5"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Merpip.png" x="100" y="290" width="60" height="60"/>
+<text x="130" y="376" fill="#e9ecf8" font-size="14" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">어람쥐 ×2</text>
+<text x="130" y="391" fill="#a9b0d0" font-size="11" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Merpip</text>
+<circle cx="190" cy="120" r="38" fill="#262b45" stroke="#7fd36b" stroke-width="2.5"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Rock_Crusher.png" x="160" y="90" width="60" height="60"/>
+<text x="190" y="176" fill="#e9ecf8" font-size="14" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">쇄석기</text>
+<text x="190" y="191" fill="#a9b0d0" font-size="11" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Rock Crusher</text>
+<circle cx="880" cy="150" r="38" fill="#3a3424" stroke="#f6c445" stroke-width="2.5" stroke-dasharray="5 4"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Slime.png" x="850" y="120" width="60" height="60"/>
+<text x="880" y="206" fill="#e9ecf8" font-size="14" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">는지렁이</text>
+<text x="880" y="221" fill="#a9b0d0" font-size="11" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Slime</text>
+<circle cx="800" cy="520" r="38" fill="#3a3424" stroke="#f6c445" stroke-width="2.5" stroke-dasharray="5 4"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Mucin.png" x="770" y="490" width="60" height="60"/>
+<text x="800" y="576" fill="#e9ecf8" font-size="14" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">뮤신</text>
+<text x="800" y="591" fill="#a9b0d0" font-size="11" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Mucin</text>
+<circle cx="110" cy="520" r="38" fill="#3a3424" stroke="#f6c445" stroke-width="2.5" stroke-dasharray="5 4"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Mess_Table.png" x="80" y="490" width="60" height="60"/>
+<text x="110" y="576" fill="#e9ecf8" font-size="14" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">식탁</text>
+<text x="110" y="591" fill="#a9b0d0" font-size="11" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Mess Table</text>
+<rect x="490.3" y="83.5" width="99.4" height="23" rx="6" fill="#11131f" stroke="#7fd36b" stroke-width="1.2"/>
+<text x="540" y="99.5" fill="#7fd36b" font-size="12.5" font-weight="700" text-anchor="middle">35 kg/사이클</text>
+<rect x="654.572" y="221.431" width="101.2" height="23" rx="6" fill="#11131f" stroke="#7fd36b" stroke-width="1.2"/>
+<text x="705.172" y="237.431" fill="#7fd36b" font-size="12.5" font-weight="700" text-anchor="middle">진주 6.25 kg</text>
+<rect x="598.423" y="381.148" width="88.4" height="40" rx="6" fill="#11131f" stroke="#7fd36b" stroke-width="1.2"/>
+<text x="642.623" y="397.148" fill="#7fd36b" font-size="12.5" font-weight="700" text-anchor="middle">착유 오볼린</text>
+<text x="642.623" y="414.148" fill="#7fd36b" font-size="12.5" font-weight="700" text-anchor="middle">약 66 kg</text>
+<rect x="399.8" y="458.5" width="60.4" height="23" rx="6" fill="#11131f" stroke="#7fd36b" stroke-width="1.2"/>
+<text x="430" y="474.5" fill="#7fd36b" font-size="12.5" font-weight="700" text-anchor="middle">5.9 kg</text>
+<rect x="188.542" y="390.066" width="67.8" height="23" rx="6" fill="#11131f" stroke="#7fd36b" stroke-width="1.2"/>
+<text x="222.442" y="406.066" fill="#7fd36b" font-size="12.5" font-weight="700" text-anchor="middle">1.75 kg</text>
+<rect x="106.172" y="222.261" width="99.4" height="23" rx="6" fill="#11131f" stroke="#7fd36b" stroke-width="1.2"/>
+<text x="155.872" y="238.261" fill="#7fd36b" font-size="12.5" font-weight="700" text-anchor="middle">코퀴나 35 kg</text>
+<rect x="285.9" y="83.5" width="38.2" height="23" rx="6" fill="#11131f" stroke="#7fd36b" stroke-width="1.2"/>
+<text x="305" y="99.5" fill="#7fd36b" font-size="12.5" font-weight="700" text-anchor="middle">1:1</text>
+<rect x="776.139" y="232.438" width="53" height="23" rx="6" fill="#11131f" stroke="#f6c445" stroke-width="1.2"/>
+<text x="802.639" y="248.438" fill="#f6c445" font-size="12.5" font-weight="700" text-anchor="middle">24 kg</text>
+<rect x="653.5" y="483.5" width="53" height="23" rx="6" fill="#11131f" stroke="#f6c445" stroke-width="1.2"/>
+<text x="680" y="499.5" fill="#f6c445" font-size="12.5" font-weight="700" text-anchor="middle">53 kg</text>
+<rect x="157.2" y="483.5" width="95.6" height="23" rx="6" fill="#11131f" stroke="#f6c445" stroke-width="1.2"/>
+<text x="205" y="499.5" fill="#f6c445" font-size="12.5" font-weight="700" text-anchor="middle">4 kg = 20회</text>
+<line x1="14" y1="622" x2="36" y2="622" stroke="#7fd36b" stroke-width="3"/>
+<text x="42" y="626" fill="#a9b0d0" font-size="11.5">고리</text>
+<line x1="124" y1="622" x2="146" y2="622" stroke="#60d4e8" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="152" y="626" fill="#a9b0d0" font-size="11.5">밖에서 넣음</text>
+<line x1="234" y1="622" x2="256" y2="622" stroke="#f6c445" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="262" y="626" fill="#a9b0d0" font-size="11.5">남는 것</text>
+<text x="928" y="628" fill="#6c7397" font-size="10.5" text-anchor="end">시콰인 2마리 기준, 길들인 상태 · 아이콘 © Klei Entertainment</text>
+</svg>
