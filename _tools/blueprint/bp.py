@@ -34,7 +34,11 @@ ROOM = dict(  # (채움, 테두리)
 
 class BP:
     def __init__(self, name, cols, rows, unit=20, title=None, x0=0, y0=0,
-                 label_every=None, rock=True, note=None, legend_cols=2, top_pad=0, show_zero=False):
+                 label_every=None, rock=True, note=None, legend_cols=2, top_pad=0, show_zero=False,
+                 game_x=None, game_y=None):
+        """game_x / game_y: 게임 셀 좌표 눈금. game_x = 0번 열의 게임 x, game_y = 0번 행(맨 위)의 게임 y
+        (게임 y는 위로 커지므로 아래로 갈수록 줄어듦). 주면 굵은 선도 게임 좌표 10의 배수에 맞춤."""
+        self.gx, self.gy = game_x, game_y
         self.name, self.cols, self.rows, self.u = name, cols, rows, unit
         self.title, self.note = title, note
         self.x0, self.y0 = x0, y0          # 이 칸이 1번 (눈금 번호 기준)
@@ -276,19 +280,22 @@ class BP:
     def _grid(self):
         u, cols, rows = self.u, self.cols, self.rows
         x0, y0, x1, y1 = self.X(0), self.Y(0), self.X(cols), self.Y(rows)
-        minor = ''.join('M%g %gV%g' % (self.X(i), y0, y1) for i in range(cols + 1) if (i - self.x0) % 5) + \
-            ''.join('M%g %gH%g' % (x0, self.Y(j), x1) for j in range(rows + 1) if (j - self.y0) % 5)
-        major = ''.join('M%g %gV%g' % (self.X(i), y0, y1) for i in range(cols + 1) if not (i - self.x0) % 5) + \
-            ''.join('M%g %gH%g' % (x0, self.Y(j), x1) for j in range(rows + 1) if not (j - self.y0) % 5)
-        ten = ''.join('M%g %gV%g' % (self.X(i), y0, y1) for i in range(cols + 1) if not (i - self.x0) % 10) + \
-            ''.join('M%g %gH%g' % (x0, self.Y(j), x1) for j in range(rows + 1) if not (j - self.y0) % 10)
+        # 경계 i(왼쪽 = i번 열)의 기준값. 게임 좌표 모드에선 열 i의 게임 x, 행 경계 j는 j-1행 아래 = 게임 y가 10의 배수인 행 위.
+        bx = (lambda i: self.gx + i) if self.gx is not None else (lambda i: i - self.x0)
+        by = (lambda j: self.gy - j + 1) if self.gy is not None else (lambda j: j - self.y0)
+        minor = ''.join('M%g %gV%g' % (self.X(i), y0, y1) for i in range(cols + 1) if bx(i) % 5) + \
+            ''.join('M%g %gH%g' % (x0, self.Y(j), x1) for j in range(rows + 1) if by(j) % 5)
+        major = ''.join('M%g %gV%g' % (self.X(i), y0, y1) for i in range(cols + 1) if not bx(i) % 5) + \
+            ''.join('M%g %gH%g' % (x0, self.Y(j), x1) for j in range(rows + 1) if not by(j) % 5)
+        ten = ''.join('M%g %gV%g' % (self.X(i), y0, y1) for i in range(cols + 1) if not bx(i) % 10) + \
+            ''.join('M%g %gH%g' % (x0, self.Y(j), x1) for j in range(rows + 1) if not by(j) % 10)
         out = ['<path d="%s" stroke="#ffffff" stroke-opacity=".09" stroke-width="1" fill="none"/>' % minor,
                '<path d="%s" stroke="#ffffff" stroke-opacity=".22" stroke-width="1" fill="none"/>' % major,
                '<path d="%s" stroke="#ffffff" stroke-opacity=".38" stroke-width="1.6" fill="none"/>' % ten]
         # 눈금
         tk = []
         for i in range(cols):
-            n = i - self.x0 + 1
+            n = self.gx + i if self.gx is not None else i - self.x0 + 1
             cx = self.X(i) + u / 2
             big = n % 5 == 0 or n == 1
             tk.append('M%g %gv%g' % (cx, y0 - 2, -(5 if big else 3)))
@@ -296,7 +303,7 @@ class BP:
                 out.append('<text x="%g" y="%g" fill="%s" font-size="%g" text-anchor="middle">%d</text>' % (
                     cx, y0 - 9, '#cfd3e6' if big else '#8a90ad', 8.5 if u < 16 else 9, n))
         for j in range(rows):
-            n = j - self.y0 + 1
+            n = self.gy - j if self.gy is not None else j - self.y0 + 1
             cy = self.Y(j) + u / 2
             big = n % 5 == 0 or n == 1
             tk.append('M%g %gh%g' % (x0 - 2, cy, -(5 if big else 3)))
@@ -321,7 +328,8 @@ class BP:
             out.append('<rect x="%g" y="%g" width="%g" height="8" fill="%s" stroke="#cfd3e6" stroke-width=".8"/>' % (
                 bx + i * u, y + 3, u, '#cfd3e6' if i % 2 == 0 else '#11131f'))
         out.append('<text x="%g" y="%g" fill="%s" font-size="10">%d칸</text>' % (bx + n * u + 5, y + 11, C['dim'], n))
-        info = '1칸 = 1타일 · 전체 %d × %d칸 · 눈금 숫자 = 칸 번호, 선: 5칸마다 굵게, 10칸마다 더 굵게' % (self.cols, self.rows)
+        info = '1칸 = 1타일 · 전체 %d × %d칸 · 눈금 숫자 = %s, 선: 5칸마다 굵게, 10칸마다 더 굵게' % (
+            self.cols, self.rows, '게임 셀 좌표 (x 오른쪽, y 위로 증가)' if self.gx is not None else '칸 번호')
         if W < 760:
             out.append('<text x="20" y="%g" fill="%s" font-size="10">%s</text>' % (y + 28, C['dim'], escape(info)))
             y += 18
