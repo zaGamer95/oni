@@ -56,9 +56,32 @@ SWEEP = [
     ".HH...........................H...."
 ]
 
+TANK = [
+    "...=.H............p.......",
+    ".....H....................",
+    ".c...H....................",
+    "====.H.==eBB====c=========",
+    "..c..H.=.BBBBBc.==pppppppp",
+    ".....H.=rBBBBBBBB=pppppppp",
+    "====.H.=BBBBBBBBB=pppppppp",
+    ".....H.=BBBBBBBBB=pppppppp",
+    ".....H.=HBBBBBBBB=========",
+    "====.H.=HBBBBBBBB=...p....",
+    ".....H.=HBBBBBBBB=........",
+    ".....Hc=HBBBBBBBB=........",
+    "c....H.=HBBBBBe=e=..p.....",
+    "=e==.H.===================",
+    ".....H.=..................",
+    ".....H.=.......=..........",
+    ".....H....................",
+    ".....H.c..................",
+    "ee==.H.===================",
+    "...=.Hc=.................."
+]
+
 FILL = {
     '.': '#1c3329', 'p': '#38381e', 'c': '#2e2e33', 'n': '#4c2a4e', 'l': '#33421c', 'h': '#45203c', ' ': '#07070c',
-    'w': C['water'], 'd': C['polluted'], 'N': '#4f7a1a',
+    'w': C['water'], 'B': C['brine'], 'd': C['polluted'], 'N': '#4f7a1a',
     '#': '#6a2f5c', 'X': '#1a1a1a', 'm': '#4d5a24', 'A': '#2a5a3e', 'Q': '#8d93a3', 'e': '#6a5230',
     'z': '#5b4a5e', 'r': C['rock'],
 }
@@ -231,5 +254,101 @@ def sweepy():
     return d
 
 
+def aircon():
+    """냉방실 + 탈염기: 공업실 아래 빈방(y 83~86)과 위층 통로(y 93~96)."""
+    gx, gy = 72, 99
+    X = lambda x: x - gx
+    Y = lambda y: gy - y
+    d = BP('case1-perse-aircon-brine', cols=len(POWER[0]), rows=len(POWER), unit=19, game_x=gx, game_y=gy,
+           title='⑤ 에어컨 + 염수 소모처 · 공업실 아래 냉방실 12×4 + 위층 탈염기',
+           note='열 흐름: 공업층 공기 → 방사형 파이프 냉각수 루프 → 강철 열액체조화기 → 냉방실 오염된 물 웅덩이 → 염수 파이프가 열을 들고 → 탈염기 → 물·소금.\n'
+                '염수 = 본진 수조가 넘치는 몫 (20°C, 평균 약 1 t/사이클). 웅덩이를 지나며 20 → 약 35°C로 데워져 열 약 85 kDTU/s를 들고 나감 (평균).\n'
+                '증기 터빈 없이도 염수가 열을 가져가서 플라스틱이 필요 없음. 열이 염수 몫보다 커지면 그때 터빈 (플라스틱 200 kg/대).\n'
+                '탈염기 1대 = 염수 5 kg/s 처리 → 지금 유입량이면 약 33% 가동: 물 약 700 kg/사이클 + 소금 약 300 kg/사이클 (1,000 kg 차면 복제체가 비움).\n'
+                '①의 천연가스 발전기 2대가 메시 타일로 떨어뜨리는 오염된 물이 그대로 이 웅덩이로 들어감 (처음엔 옆 물탱크 아래 오염된 물로 2줄 채움).',
+           legend_cols=2)
+    terrain(d, POWER, skip={(X(x), Y(82)) for x in range(76, 90)})
+    old(d, gx, gy, 86, 88, 2, 2, 'Kiln', '가마')
+    old(d, gx, gy, 88, 88, 2, 2, 'Kiln', '가마')
+    old(d, gx, gy, 91, 88, 3, 3, 'Coal_Generator', '석탄')
+    old(d, gx, gy, 94, 88, 3, 3, 'Coal_Generator', '석탄')
+    old(d, gx, gy, 96, 88, 2, 2, 'Smart_Battery', None, '스마트 배터리')
+    old(d, gx, gy, 99, 88, 1, 2, 'Oxygen_Diffuser', None, '산소 확산기')
+    old(d, gx, gy, 101, 88, 3, 4, 'Metal_Refinery', '제련소')
+    old(d, gx, gy, 98, 83, 2, 2, 'Liquid_Pump', None, '액체 펌프 (지금)')
+    # ①에서 계획한 천연가스 발전기 (흐리게)
+    d.bld(X(77), Y(90), 4, 3, 'Natural_Gas_Generator', '① 발전기', color='#f4a442', planned=True, fs=7.5)
+    d.bld(X(81), Y(90), 4, 3, 'Natural_Gas_Generator', '① 발전기', color='#f4a442', planned=True, fs=7.5)
+    d.tiles(X(79), Y(87), 1, 1, 'mesh')
+    d.tiles(X(83), Y(87), 1, 1, 'mesh')
+
+    # 냉방실: 바닥 y82 (사다리 줄을 단열 타일로), 벽 x76·x89, 안 x77~88 y83~86
+    d.tiles(X(76), Y(82), 14, 1, 'ins')
+    d.tiles(X(76), Y(84), 1, 2, 'ins')
+    d.door(X(76), Y(86))
+    d.tiles(X(89), Y(86), 1, 4, 'ins')
+    d.room(X(77), Y(86), 12, 4, '냉방실', 'cool', dims='wh', dim_w_at=Y(82) + .5, dim_h_at=X(89) + .5, label_at='top')
+    d.fill(X(77), Y(84), 12, 2, C['polluted'], op=.9)
+    d.text(X(80) + .5, Y(83) + .7, '오염된 물 2줄 ≈ 24 t', '#e8e0a0', 8.5, halo=True)
+    d.bld(X(86), Y(84), 2, 2, 'Thermo_Aquatuner', '강철', color=C['cold'], fs=7.5)
+    d.icon(X(85), Y(85), 1, 1, 'Liquid_Pipe_Thermo_Sensor', title='온도 센서 (웅덩이 90°C 넘으면 열액체조화기 끔)')
+    # 염수 경로: 수조 → x104 → y89 → x88 아래로 → 웅덩이 지그재그 (y83 서쪽, y84 동쪽) → x84 위로 → 위층 y93 → 탈염기
+    d.line([(X(104), Y(99)), (X(104), Y(89)), (X(88), Y(89)), (X(88), Y(83)), (X(78), Y(83)), (X(78), Y(84)),
+            (X(84), Y(84)), (X(84), Y(93)), (X(85), Y(93))], '#5fe0c8', w=3.4, arrow=True)
+    d.text(X(104) + .5, Y(99) + .8, '↑ 수조 (120, 130)에서', '#7fe0d0', 8.5, anchor='end', halo=True)
+    # 냉각수 루프: 열액체조화기 → 공업실 천장 → 위층 천장 → x77로 내려와 돌아옴
+    d.line([(X(87), Y(85)), (X(87), Y(91)), (X(103), Y(91)), (X(103), Y(96)), (X(77), Y(96))],
+           'cold', w=2.6, dash='6 3')
+    d.line([(X(77), Y(96)), (X(77), Y(85)), (X(86), Y(85))], 'ins_cold', w=2.6, arrow=True)
+    # 위층 탈염기 + 물
+    d.bld(X(85), Y(95), 4, 3, 'Desalinator', '탈염기', color='#7fe0d0', fs=8.5)
+    d.dim(X(85), X(89), Y(96) + .5)
+    d.line([(X(88), Y(94)), (X(101), Y(94)), (X(101), Y(86))], 'liquid', arrow=True)
+    d.bld(X(101), Y(86), 1, 1, 'Liquid_Vent', None, color=C['liquid'], title='액체 배출구 → 물탱크 (x 98~103)')
+    d.text(X(100), Y(85) + .4, '물탱크', '#cfe8ff', 8.5, halo=True)
+
+    d.key('icon', '열액체조화기 2×2 · 강철 1,200 kg (2,100 kg 있음, 과열 325°C) · 1,200 W', 'Thermo_Aquatuner')
+    d.key('icon', '탈염기 4×3 · 금속 광석 200 kg · 480 W · 염수 5 kg/s → 물 3.5 + 소금 1.5', 'Desalinator')
+    d.key('line', '염수 파이프 (냉방실 안은 방사형 = 열을 받음)', '#5fe0c8')
+    d.key('dash', '냉각수 루프: 공업실·위층 천장은 방사형 파이프 (열을 모음)', 'cold')
+    d.key('ins', '냉각수 돌아오는 줄: 절연 액체 파이프', 'cold')
+    d.key('line', '탈염기 물 → 물탱크', 'liquid')
+    d.key('tile', '단열 타일: 냉방실 바닥 (지금 사다리 줄) · 벽', 'ins')
+    d.key('room', '냉방실 (사방 단열)', 'cool')
+    d.key('icon', '온도 센서 2개: 공업실 30°C 넘으면 켬 · 웅덩이 90°C 넘으면 끔', 'Liquid_Pipe_Thermo_Sensor')
+    d.key('icon', '① 천연가스 발전기 (계획, 흐리게): 오염된 물이 웅덩이로', 'Natural_Gas_Generator')
+    d.key('dim', '치수선 (칸)')
+    return d
+
+
+def brine_tank():
+    gx, gy = 99, 135
+    X = lambda x: x - gx
+    Y = lambda y: gy - y
+    d = BP('case1-perse-brine-tank', cols=len(TANK[0]), rows=len(TANK), unit=22, game_x=gx, game_y=gy,
+           title='⑤-1 염수 넘치는 몫 따기 · 본진 수조 (x 107~115, y 123~131)',
+           note='수조는 지금 가득 (염수 약 76 t, 20°C). 들어오는 염수 줄 (y 130, 동쪽에서) 에 가지를 쳐서 탈염기로 보냄.\n'
+                '탱크 쪽 줄엔 액체 중단 (Liquid Shutoff) + 탱크 맨 위 칸 액체 압력 센서: 맨 위 칸이 차 있으면 닫힘 → 염수가 모두 탈염기 쪽으로.\n'
+                '수조 수위는 그대로라 비콘·연통 산호·따개비는 영향 없음. 내려가는 파이프는 사다리 통로 x 104를 따라 약 70칸.',
+           legend_cols=1)
+    terrain(d, TANK)
+    d.room(X(107), Y(131), 9, 9, None, 'water', dims='wh', dashed=True, dim_w_at=Y(122) + .5, dim_h_at=X(106) + .5)
+    d.text(X(111) + .5, Y(127) + .5, '수조 (염수)', '#e0fff8', 10, bold=True, halo=True)
+    d.bld(X(115), Y(130), 1, 1, 'Liquid_Vent', None, color=C['liquid'], title='지금 있는 액체 배출구 (탱크 입구)')
+    d.line([(X(124), Y(130)), (X(116), Y(130))], '#5fe0c8', w=3.4, arrow=True)
+    d.icon(X(118), Y(130), 1, 1, 'Liquid_Shutoff', title='액체 중단 (탱크 줄)')
+    d.icon(X(112), Y(131), 1, 1, 'Hydro_Sensor', title='액체 압력 센서 (탱크 맨 위 칸)')
+    d.line([(X(112), Y(131)), (X(112), Y(132)), (X(118), Y(132)), (X(118), Y(130))], 'auto', w=1.6, dash='3 2')
+    d.line([(X(120), Y(130)), (X(120), Y(119)), (X(104), Y(119)), (X(104), Y(116))], '#5fe0c8', w=3.4, arrow=True)
+    d.text(X(120) + .5, Y(129) + .2, '가지', '#7fe0d0', 9, halo=True)
+    d.text(X(104) + .5, Y(116) + .9, '↓ 냉방실로 (x 104, y 89)', '#7fe0d0', 9, anchor='start', halo=True)
+    d.key('line', '염수 파이프 (들어오는 줄 · 새 가지)', '#5fe0c8')
+    d.key('icon', '액체 중단: 탱크가 차면 닫힘', 'Liquid_Shutoff')
+    d.key('icon', '액체 압력 센서 (탱크 맨 위 칸, 예: 500 kg 넘으면 초록 → NOT 거쳐 닫기)', 'Hydro_Sensor')
+    d.key('dash', '자동화 와이어', 'auto')
+    d.key('dim', '치수선 (칸)')
+    return d
+
+
 def build():
-    return [power(), geotuner(), sweepy()]
+    return [power(), geotuner(), sweepy(), aircon(), brine_tank()]
