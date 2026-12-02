@@ -1,0 +1,98 @@
+<svg class="cyc-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 570" role="img" aria-label="강철 제련: 사이클 3 (Spaced Out! 황량땅, 실제 9분 27초)" font-family="Noto Sans KR, sans-serif">
+<rect width="1000" height="570" fill="#11131f"/>
+<text x="20" y="24" fill="#e9ecf8" font-size="15" font-weight="700">강철 제련: 사이클 3 (Spaced Out! 황량땅, 실제 9분 27초)</text>
+<text x="980" y="24" fill="#a9b0d0" font-size="12" text-anchor="end">TabeYuriko · 2025-08 (1위)</text>
+<rect x="70" y="297" width="821.333" height="22" rx="4" fill="#5b8def" fill-opacity="0.85"/>
+<text x="480.667" y="313" fill="#11131f" font-size="12" font-weight="700" text-anchor="middle">연구 5 + 고급 2 (연구원 3명)</text>
+<rect x="70" y="325" width="322.667" height="22" rx="4" fill="#7fd36b" fill-opacity="0.85"/>
+<text x="231.333" y="341" fill="#11131f" font-size="12" font-weight="700" text-anchor="middle">바이오닉 수면 → 칩</text>
+<rect x="627.333" y="325" width="176" height="22" rx="4" fill="#c08a4a" fill-opacity="0.85"/>
+<text x="715.333" y="341" fill="#11131f" font-size="12" font-weight="700" text-anchor="middle">철·화석 채굴</text>
+<rect x="803.333" y="325" width="96.8" height="22" rx="4" fill="#f6c445" fill-opacity="0.85"/>
+<text x="851.733" y="341" fill="#11131f" font-size="12" font-weight="700" text-anchor="middle">석회·제련</text>
+<line x1="70" y1="285" x2="950" y2="285" stroke="#e9ecf8" stroke-width="3"/>
+<line x1="70" y1="276" x2="70" y2="285" stroke="#e9ecf8" stroke-width="2"/>
+<text x="70" y="369" fill="#e9ecf8" font-size="12" text-anchor="middle">사이클 0</text>
+<line x1="143.333" y1="281" x2="143.333" y2="285" stroke="#e9ecf8" stroke-width="1"/>
+<line x1="216.667" y1="281" x2="216.667" y2="285" stroke="#e9ecf8" stroke-width="1"/>
+<line x1="290" y1="281" x2="290" y2="285" stroke="#e9ecf8" stroke-width="1"/>
+<line x1="363.333" y1="276" x2="363.333" y2="285" stroke="#e9ecf8" stroke-width="2"/>
+<text x="363.333" y="369" fill="#e9ecf8" font-size="12" text-anchor="middle">1</text>
+<line x1="436.667" y1="281" x2="436.667" y2="285" stroke="#e9ecf8" stroke-width="1"/>
+<line x1="510" y1="281" x2="510" y2="285" stroke="#e9ecf8" stroke-width="1"/>
+<line x1="583.333" y1="281" x2="583.333" y2="285" stroke="#e9ecf8" stroke-width="1"/>
+<line x1="656.667" y1="276" x2="656.667" y2="285" stroke="#e9ecf8" stroke-width="2"/>
+<text x="656.667" y="369" fill="#e9ecf8" font-size="12" text-anchor="middle">2</text>
+<line x1="730" y1="281" x2="730" y2="285" stroke="#e9ecf8" stroke-width="1"/>
+<line x1="803.333" y1="281" x2="803.333" y2="285" stroke="#e9ecf8" stroke-width="1"/>
+<line x1="876.667" y1="281" x2="876.667" y2="285" stroke="#e9ecf8" stroke-width="1"/>
+<line x1="950" y1="276" x2="950" y2="285" stroke="#e9ecf8" stroke-width="2"/>
+<text x="950" y="369" fill="#e9ecf8" font-size="12" text-anchor="middle">3</text>
+<text x="950" y="389" fill="#f6c445" font-size="13" font-weight="700" text-anchor="end">사이클 3 강철 ✓</text>
+<line x1="99.3333" y1="245" x2="99.3333" y2="285" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="99.3333" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="99.3333" cy="195" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Cryotank_3000.png" x="79.3333" y="175" width="40" height="40"/>
+<text x="99.3333" y="231" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">해동 (갇히게 파기)</text>
+<text x="99.3333" y="244" fill="#a9b0d0" font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Cryotank 3000</text>
+<line x1="172.667" y1="185" x2="172.667" y2="285" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="172.667" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="172.667" cy="135" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Compact_Discharger.png" x="152.667" y="115" width="40" height="40"/>
+<text x="172.667" y="171" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">첫 연구: 소형 방전기</text>
+<text x="172.667" y="184" fill="#a9b0d0" font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Compact Discharger</text>
+<line x1="246" y1="375" x2="246" y2="408" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="246" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="246" cy="430" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Metal_Power_Bank.png" x="226" y="410" width="40" height="40"/>
+<text x="246" y="466" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">바이오닉 파워 뱅크 3개</text>
+<text x="246" y="479" fill="#a9b0d0" font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Metal Power Bank</text>
+<line x1="363.333" y1="125" x2="363.333" y2="285" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="363.333" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="363.333" cy="75" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Microchip.png" x="343.333" y="55" width="40" height="40"/>
+<text x="363.333" y="111" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">마이크로칩</text>
+<text x="363.333" y="124" fill="#a9b0d0" font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Microchip</text>
+<line x1="407.333" y1="245" x2="407.333" y2="285" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="407.333" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="407.333" cy="195" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Researching_Booster.png" x="387.333" y="175" width="40" height="40"/>
+<text x="407.333" y="231" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">연구 부스터</text>
+<text x="407.333" y="244" fill="#a9b0d0" font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Researching Booster</text>
+<line x1="524.667" y1="185" x2="524.667" y2="285" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="524.667" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="524.667" cy="135" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Super_Computer.png" x="504.667" y="115" width="40" height="40"/>
+<text x="524.667" y="171" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">슈퍼 컴퓨터 2대</text>
+<text x="524.667" y="184" fill="#a9b0d0" font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Super Computer</text>
+<line x1="627.333" y1="375" x2="627.333" y2="473" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="627.333" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="627.333" cy="495" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Iron.png" x="607.333" y="475" width="40" height="40"/>
+<text x="627.333" y="531" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">정제 철 (불모)</text>
+<text x="627.333" y="544" fill="#a9b0d0" font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Iron</text>
+<line x1="700.667" y1="375" x2="700.667" y2="408" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="700.667" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="700.667" cy="430" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Fossil.png" x="680.667" y="410" width="40" height="40"/>
+<text x="700.667" y="466" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">화석 (기름 생물군계)</text>
+<text x="700.667" y="479" fill="#a9b0d0" font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Fossil</text>
+<line x1="788.667" y1="125" x2="788.667" y2="285" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="788.667" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="788.667" cy="75" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Rock_Crusher.png" x="768.667" y="55" width="40" height="40"/>
+<text x="788.667" y="111" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">쇄석기: 화석 → 석회</text>
+<text x="788.667" y="124" fill="#a9b0d0" font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Rock Crusher</text>
+<line x1="832.667" y1="375" x2="832.667" y2="408" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="832.667" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="832.667" cy="430" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Liquid_Reservoir.png" x="812.667" y="410" width="40" height="40"/>
+<text x="832.667" y="466" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">냉각수 액체 저장소</text>
+<text x="832.667" y="479" fill="#a9b0d0" font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Liquid Reservoir</text>
+<line x1="900.133" y1="185" x2="900.133" y2="285" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="900.133" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="900.133" cy="135" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Steel.png" x="880.133" y="115" width="40" height="40"/>
+<text x="900.133" y="171" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">금속 제련소 → 강철</text>
+<text x="900.133" y="184" fill="#a9b0d0" font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Metal Refinery</text>
+</svg>
