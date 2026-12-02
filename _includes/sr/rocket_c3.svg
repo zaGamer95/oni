@@ -1,0 +1,92 @@
+<svg class="cyc-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 570" role="img" aria-label="첫 로켓 발사: 사이클 3 (Spaced Out!, 실제 9분 55초)" font-family="Noto Sans KR, sans-serif">
+<rect width="1000" height="570" fill="#11131f"/>
+<text x="20" y="24" fill="#e9ecf8" font-size="15" font-weight="700">첫 로켓 발사: 사이클 3 (Spaced Out!, 실제 9분 55초)</text>
+<text x="980" y="24" fill="#a9b0d0" font-size="12" text-anchor="end">TabeYuriko · 2025-07</text>
+<rect x="70" y="297" width="586.667" height="22" rx="4" fill="#5b8def" fill-opacity="0.85"/>
+<text x="363.333" y="313" fill="#11131f" font-size="12" font-weight="700" text-anchor="middle">연구 6개만 (슈퍼 컴퓨터)</text>
+<rect x="128.667" y="325" width="498.667" height="22" rx="4" fill="#c08a4a" fill-opacity="0.85"/>
+<text x="378" y="341" fill="#11131f" font-size="12" font-weight="700" text-anchor="middle">채굴: 금속광석·흙·수은</text>
+<rect x="656.667" y="297" width="102.667" height="22" rx="4" fill="#7fd36b" fill-opacity="0.85"/>
+<text x="708" y="313" fill="#11131f" font-size="12" font-weight="700" text-anchor="middle">이동·정리</text>
+<rect x="759.333" y="297" width="176" height="22" rx="4" fill="#e8615a" fill-opacity="0.85"/>
+<text x="847.333" y="313" fill="#11131f" font-size="12" font-weight="700" text-anchor="middle">적색 경보: 로켓 조립</text>
+<line x1="70" y1="285" x2="950" y2="285" stroke="#e9ecf8" stroke-width="3"/>
+<line x1="70" y1="276" x2="70" y2="285" stroke="#e9ecf8" stroke-width="2"/>
+<text x="70" y="369" fill="#e9ecf8" font-size="12" text-anchor="middle">사이클 0</text>
+<line x1="143.333" y1="281" x2="143.333" y2="285" stroke="#e9ecf8" stroke-width="1"/>
+<line x1="216.667" y1="281" x2="216.667" y2="285" stroke="#e9ecf8" stroke-width="1"/>
+<line x1="290" y1="281" x2="290" y2="285" stroke="#e9ecf8" stroke-width="1"/>
+<line x1="363.333" y1="276" x2="363.333" y2="285" stroke="#e9ecf8" stroke-width="2"/>
+<text x="363.333" y="369" fill="#e9ecf8" font-size="12" text-anchor="middle">1</text>
+<line x1="436.667" y1="281" x2="436.667" y2="285" stroke="#e9ecf8" stroke-width="1"/>
+<line x1="510" y1="281" x2="510" y2="285" stroke="#e9ecf8" stroke-width="1"/>
+<line x1="583.333" y1="281" x2="583.333" y2="285" stroke="#e9ecf8" stroke-width="1"/>
+<line x1="656.667" y1="276" x2="656.667" y2="285" stroke="#e9ecf8" stroke-width="2"/>
+<text x="656.667" y="369" fill="#e9ecf8" font-size="12" text-anchor="middle">2</text>
+<line x1="730" y1="281" x2="730" y2="285" stroke="#e9ecf8" stroke-width="1"/>
+<line x1="803.333" y1="281" x2="803.333" y2="285" stroke="#e9ecf8" stroke-width="1"/>
+<line x1="876.667" y1="281" x2="876.667" y2="285" stroke="#e9ecf8" stroke-width="1"/>
+<line x1="950" y1="276" x2="950" y2="285" stroke="#e9ecf8" stroke-width="2"/>
+<text x="950" y="369" fill="#e9ecf8" font-size="12" text-anchor="middle">3</text>
+<text x="950" y="389" fill="#f6c445" font-size="13" font-weight="700" text-anchor="end">사이클 3 발사 ✓</text>
+<line x1="84.6667" y1="245" x2="84.6667" y2="285" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="84.6667" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="84.6667" cy="195" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Research_Station.png" x="64.6667" y="175" width="40" height="40"/>
+<text x="61.6667" y="231" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="start" paint-order="stroke" stroke="#11131f" stroke-width="4">연구스테이션·뒷간</text>
+<text x="61.6667" y="244" fill="#a9b0d0" font-size="10.5" text-anchor="start" paint-order="stroke" stroke="#11131f" stroke-width="3">Research Station</text>
+<line x1="172.667" y1="185" x2="172.667" y2="285" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="172.667" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="172.667" cy="135" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Cryotank_3000.png" x="152.667" y="115" width="40" height="40"/>
+<text x="172.667" y="171" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">텔레포터 행성 해동</text>
+<text x="172.667" y="184" fill="#a9b0d0" font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Cryotank 3000</text>
+<line x1="290" y1="125" x2="290" y2="285" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="290" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="290" cy="75" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Super_Computer.png" x="270" y="55" width="40" height="40"/>
+<text x="290" y="111" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">슈퍼 컴퓨터</text>
+<text x="290" y="124" fill="#a9b0d0" font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Super Computer</text>
+<line x1="246" y1="375" x2="246" y2="408" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="246" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="246" cy="430" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Manual_Generator.png" x="226" y="410" width="40" height="40"/>
+<text x="246" y="466" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">수동 발전기·배터리</text>
+<text x="246" y="479" fill="#a9b0d0" font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Manual Generator</text>
+<line x1="466" y1="245" x2="466" y2="285" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="466" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="466" cy="195" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Rocket_Platform.png" x="446" y="175" width="40" height="40"/>
+<text x="466" y="231" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">로켓 플랫폼 연구</text>
+<text x="466" y="244" fill="#a9b0d0" font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Rocket Platform</text>
+<line x1="510" y1="375" x2="510" y2="473" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="510" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="510" cy="495" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Liquid_Mercury.png" x="490" y="475" width="40" height="40"/>
+<text x="510" y="531" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">수은 채굴 (발사대 재료)</text>
+<text x="510" y="544" fill="#a9b0d0" font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Mercury</text>
+<line x1="744.667" y1="185" x2="744.667" y2="285" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="744.667" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="744.667" cy="135" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Gas_Pump.png" x="724.667" y="115" width="40" height="40"/>
+<text x="744.667" y="171" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">CO2 덩어리 펌프</text>
+<text x="744.667" y="184" fill="#a9b0d0" font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Gas Pump</text>
+<line x1="818" y1="125" x2="818" y2="285" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="818" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="818" cy="75" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Basic_Nosecone.png" x="798" y="55" width="40" height="40"/>
+<text x="818" y="111" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">노즈콘 먼저</text>
+<text x="818" y="124" fill="#a9b0d0" font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Basic Nosecone</text>
+<line x1="803.333" y1="375" x2="803.333" y2="408" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="803.333" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="803.333" cy="430" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Printing_Pod.png" x="783.333" y="410" width="40" height="40"/>
+<text x="803.333" y="466" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="4">프린팅팟 → 조종사</text>
+<text x="803.333" y="479" fill="#a9b0d0" font-size="10.5" text-anchor="middle" paint-order="stroke" stroke="#11131f" stroke-width="3">Printing Pod</text>
+<line x1="935.333" y1="245" x2="935.333" y2="285" stroke="#6b7290" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="935.333" cy="285" r="4.5" fill="#f6c445"/>
+<circle cx="935.333" cy="195" r="23" fill="#262b45" stroke="#7fd36b" stroke-width="2"/>
+<image href="{{ site.baseurl }}/assets/img/icons/Carbon_Dioxide_Engine.png" x="915.333" y="175" width="40" height="40"/>
+<text x="958.333" y="231" fill="#e9ecf8" font-size="12.5" font-weight="700" text-anchor="end" paint-order="stroke" stroke="#11131f" stroke-width="4">이산화탄소 엔진 발사</text>
+<text x="958.333" y="244" fill="#a9b0d0" font-size="10.5" text-anchor="end" paint-order="stroke" stroke="#11131f" stroke-width="3">Carbon Dioxide Engine</text>
+</svg>

@@ -1,0 +1,81 @@
+# 스피드런 타임라인 스펙. 출처: speedrun.com/Oxygen_Not_Included 기록 + TabeYuriko 영상 자막·챕터 (2026-12-02 확인).
+# 사이클 위치는 영상 자막·타임스탬프에서 읽은 대략값.
+# bands: (시작, 끝, 라벨, research|dig|build|make|space|alert)
+# marks: (사이클, 아이콘, 한글, 영문, 층 1·2·3 위 / -1·-2 아래)
+
+RUNS = [
+    dict(
+        name='rocket_c3', cycles=3, title='첫 로켓 발사: 사이클 3 (Spaced Out!, 실제 9분 55초)',
+        note='TabeYuriko · 2025-07', finish='사이클 3 발사 ✓',
+        bands=[(0, 2.0, '연구 6개만 (슈퍼 컴퓨터)', 'research'), (0.2, 1.9, '채굴: 금속광석·흙·수은', 'dig', 1),
+               (2.0, 2.35, '이동·정리', 'build'), (2.35, 2.95, '적색 경보: 로켓 조립', 'alert')],
+        marks=[
+            (0.05, 'Research_Station', '연구스테이션·뒷간', 'Research Station', 1),
+            (0.35, 'Cryotank_3000', '텔레포터 행성 해동', 'Cryotank 3000', 2),
+            (0.75, 'Super_Computer', '슈퍼 컴퓨터', 'Super Computer', 3),
+            (0.6, 'Manual_Generator', '수동 발전기·배터리', 'Manual Generator', -1),
+            (1.35, 'Rocket_Platform', '로켓 플랫폼 연구', 'Rocket Platform', 1),
+            (1.5, 'Liquid_Mercury', '수은 채굴 (발사대 재료)', 'Mercury', -2),
+            (2.3, 'Gas_Pump', 'CO2 덩어리 펌프', 'Gas Pump', 2),
+            (2.55, 'Basic_Nosecone', '노즈콘 먼저', 'Basic Nosecone', 3),
+            (2.5, 'Printing_Pod', '프린팅팟 → 조종사', 'Printing Pod', -1),
+            (2.95, 'Carbon_Dioxide_Engine', '이산화탄소 엔진 발사', 'Carbon Dioxide Engine', 1),
+        ]),
+    dict(
+        name='steel_c3', cycles=3, title='강철 제련: 사이클 3 (Spaced Out! 황량땅, 실제 9분 27초)',
+        note='TabeYuriko · 2025-08 (1위)', finish='사이클 3 강철 ✓',
+        bands=[(0, 2.8, '연구 5 + 고급 2 (연구원 3명)', 'research'), (0, 1.1, '바이오닉 수면 → 칩', 'build', 1),
+               (1.9, 2.5, '철·화석 채굴', 'dig', 1), (2.5, 2.83, '석회·제련', 'make', 1)],
+        marks=[
+            (0.1, 'Cryotank_3000', '해동 (갇히게 파기)', 'Cryotank 3000', 1),
+            (0.35, 'Compact_Discharger', '첫 연구: 소형 방전기', 'Compact Discharger', 2),
+            (0.6, 'Metal_Power_Bank', '바이오닉 파워 뱅크 3개', 'Metal Power Bank', -1),
+            (1.0, 'Microchip', '마이크로칩', 'Microchip', 3),
+            (1.15, 'Researching_Booster', '연구 부스터', 'Researching Booster', 1),
+            (1.55, 'Super_Computer', '슈퍼 컴퓨터 2대', 'Super Computer', 2),
+            (1.9, 'Iron', '정제 철 (불모)', 'Iron', -2),
+            (2.15, 'Fossil', '화석 (기름 생물군계)', 'Fossil', -1),
+            (2.45, 'Rock_Crusher', '쇄석기: 화석 → 석회', 'Rock Crusher', 3),
+            (2.6, 'Liquid_Reservoir', '냉각수 액체 저장소', 'Liquid Reservoir', -1),
+            (2.83, 'Steel', '금속 제련소 → 강철', 'Metal Refinery', 2),
+        ]),
+    dict(
+        name='escape_c27', cycles=28, title='위대한 탈출 (시간의 찢어짐 돌파): 사이클 27.33 (Spaced Out!)',
+        note='TabeYuriko · 2025-01 (유일 기록)', finish='사이클 27 돌파 ✓',
+        bands=[(0, 5, '초반 연구', 'research'), (5, 14, '기지 안에서 로켓 건조', 'build'),
+               (14, 20, '행성 2개 미니팟', 'space'), (20, 27.33, '툰드라 이주 → 개방기', 'space')],
+        marks=[
+            (1, 'Cryotank_3000', '텔레포터 행성 해동', 'Cryotank 3000', 1),
+            (5, 'Power_Control_Station', '전력제어스테이션', 'Power Control Station', 2),
+            (7, 'Rocket_Platform', '기지 안 로켓', 'Rocket Platform', -1),
+            (10, 'Oxygen', '로켓 실내 산소 깜빡', 'Rocket Interior', 3),
+            (14, 'Telescope', '망원경 → 첫 행성', 'Telescope', 1),
+            (15, 'Mini-Pod', '미니팟 ×2 (14~17)', 'Mini-Pod', -2),
+            (18, 'Beeta', '벌타로 원자력', 'Beeta', -2),
+            (20, 'Trailblazer_Module', '트레일블레이저 불시착', 'Trailblazer Module', 3),
+            (21, 'Rocket_Platform', '현지 재료 발사대', 'Rocket Platform', -1),
+            (22, 'Duplicant', '팀 전원 툰드라 도착', 'Tundra', 1),
+            (27.33, 'Temporal_Tear_Opener', '시간의 찢어짐 개방기 발사', 'Temporal Tear Opener', 2),
+        ]),
+    dict(
+        name='demolior_c28', cycles=29, title='데몰리어 격파 (폭발 방어선): 사이클 28 (선사 행성 팩, 카운트다운 100)',
+        note='TabeYuriko · 2025-06 (유일 기록)', finish='사이클 28 격파 ✓',
+        bands=[(0, 10, '연구 + 는지렁이·표백석 확보', 'research'), (10, 16, '분쇄·유화 라인', 'build'),
+               (16, 27, '블래스트숏 96발 생산', 'make'), (23, 28, '발사', 'alert', 1)],
+        marks=[
+            (1, 'Microchip', '바이오닉 수면 → 칩', 'Microchip', 3),
+            (2, 'Researching_Booster', '연구 부스터 2개', 'Researching Booster', -1),
+            (3, 'Gunk_Extractor', '오물 추출기', 'Gunk Extractor', 1),
+            (5, 'Super_Computer', '슈퍼 컴퓨터', 'Super Computer', -2),
+            (7, 'Slime', '는지렁이 오물에 담가 보관', 'Slime', 2),
+            (9, 'Somnium_Synthesizer', '솜늄 합성기 옆 유리', 'Somnium Synthesizer', -1),
+            (10, 'Plant_Pulverizer', '식물 분쇄기', 'Plant Pulverizer', 3),
+            (12, 'Research_Portal', '연구 포털 해금', 'Research Portal', 1),
+            (14, 'Smart_Battery', '스마트 배터리 + 방전기 여럿', 'Smart Battery', -2),
+            (15, 'Emulsifier', '유화기', 'Emulsifier', 1),
+            (16, 'Blastshot_Maker', '첫 블래스트숏', 'Blastshot Maker', 3),
+            (22, 'Intracosmic_Blastshot', '50발', 'Intracosmic Blastshot', 1),
+            (23, 'Meteor_Blaster', '유성 블래스터 발사', 'Meteor Blaster', -1),
+            (28, 'Demolior', '데몰리어 격파', 'Demolior', 2),
+        ]),
+]
