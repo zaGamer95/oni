@@ -176,7 +176,7 @@ document.querySelectorAll('img[data-fallback]').forEach(function (img) {
   var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
     acceptNode: function (n) {
       if (!n.nodeValue || n.nodeValue.indexOf('(') < 0) return NodeFilter.FILTER_REJECT;
-      if (n.parentNode.closest('code, pre, svg, script, style, a.btn')) return NodeFilter.FILTER_REJECT;
+      if (n.parentNode.closest('code, pre, svg, script, style, a.btn, .en')) return NodeFilter.FILTER_REJECT;
       re.lastIndex = 0;
       return re.test(n.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
     }

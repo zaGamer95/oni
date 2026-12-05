@@ -1,0 +1,17 @@
+{%- assign a = include.a -%}{%- assign dn = include.D[a.dlc] -%}
+<section class="ach" id="ach-{{ a.id | downcase }}" data-dlc="{{ a.dlc }}">
+  <img class="ach-ico" src="{{ '/assets/img/achievements/' | append: a.id | downcase | append: '.png' | relative_url }}" alt="" loading="lazy" width="56" height="56">
+  <div class="ach-body">
+    <h3 class="ach-name">{{ a.ko }} <span class="en">({{ a.en }})</span><span class="ach-dlc dlc-{{ a.dlc }}" title="{{ dn.title }}">{{ dn.label }}</span></h3>
+    {%- if a.steam %}<div class="ach-steam">Steam 이름: <b>{{ a.steam }}</b></div>{% endif %}
+    {%- if a.where %}<div class="ach-where">📍 {{ a.where }}</div>{% endif %}
+    <p class="ach-goal">{{ a.goal }}</p>
+    {%- if a.steps %}
+    <ul class="ach-steps">{% for s in a.steps %}<li>{{ s }}</li>{% endfor %}</ul>
+    {%- endif %}
+    {%- if a.fail %}<p class="ach-fail">⚠ {{ a.fail }}</p>{% endif %}
+    {%- if a.tip %}
+    <details class="ach-tip"><summary>요령·주의</summary>{{ a.tip | markdownify }}</details>
+    {%- endif %}
+  </div>
+</section>

@@ -1,0 +1,400 @@
+# 산소미포함 스팀 업적 (페이지: /achievements/, achievements.md)
+# 목록·영문 이름·DLC 묶음: Steam 업적 페이지 (steamcommunity.com/stats/457140/achievements, 2026-12-05 확인, 51개)
+# 한글 이름·조건 문구: 게임 내장 strings_preinstalled_ko_klei.po (빌드 759457) 의 STRINGS.COLONY_ACHIEVEMENTS
+# 세부 조건: oxygennotincluded.wiki.gg/wiki/Achievements (빌드 736649) + 각 항목 페이지
+#
+# 필드
+#   id: Steam API 이름 (아이콘 = assets/img/achievements/<id 소문자>.png, 위키 아이콘)
+#   en: 게임 안 영문 이름 / steam: Steam 이름이 게임과 다를 때만 / ko: 게임 안 한글 이름
+#   dlc: base | so | frosty | bionic | prehistoric | aquatic
+#   goal: 한 줄 조건 / steps: 명령(Imperative)의 세부 요건 / where: 나오는 시작 행성
+#   fail: 이 콜로니에서 영영 못 따게 되는 조건 / tip: 접어 둘 요령 (Markdown)
+
+dlc_names:
+  base: {label: "기본", title: "기본 게임"}
+  so: {label: "SO", title: "Spaced Out!"}
+  frosty: {label: "Frosty", title: "The Frosty Planet Pack"}
+  bionic: {label: "Bionic", title: "The Bionic Booster Pack"}
+  prehistoric: {label: "Prehistoric", title: "The Prehistoric Planet Pack"}
+  aquatic: {label: "Aquatic", title: "The Aquatic Planet Pack"}
+
+# ───────────── 명령 (Imperatives): 콜로니의 큰 목표. 프린팅팟 화면의 "고유 명령" ─────────────
+imperatives:
+  - id: WINCONDITION_STAY
+    en: "Home Sweet Home"
+    ko: "아늑한 집"
+    dlc: base
+    goal: "한 콜로니에서 아래 4가지를 동시에 만족"
+    steps:
+      - "200주기 살아남기"
+      - "모든 복제체의 사기 (Morale) 16 이상 유지"
+      - "살아 있는 복제체 12명 이상"
+      - "위대한 기념물 (Great Monument) 완성: 기념물 기초 (Monument Base) + 기념물 중간 부분 (Monument Midsection) + 기념물 꼭대기 (Monument Top)"
+    tip: |
+      네 조건을 **같은 순간에** 만족하면 됩니다. 사기 16은 **가장 낮은 복제체** 기준이라, 한 명만 스트레스로 떨어져도 안 됩니다.
+
+  - id: WINCONDITION_LEAVE
+    en: "The Great Escape"
+    ko: "위대한 탈출"
+    dlc: base
+    goal: "기본 게임과 Spaced Out!에서 요건이 다름"
+    steps:
+      - "<b>Spaced Out!</b>: 미니팟 (Mini-Pod)을 지어 활성화해서 소행성 5곳에 콜로니 세우기"
+      - "<b>Spaced Out!</b>: 시간의 찢어짐 개방기 (Temporal Tear Opener)를 찾아 가동해 시간의 찢어짐 (Temporal Tear) 열기"
+      - "<b>둘 다</b>: 복제체를 태운 로켓을 가장 먼 스타맵 목적지(시간의 찢어짐)로 보내기 (돌아오지 않는 편도 임무)"
+    tip: |
+      기본 게임(또는 Frosty만 켠 판)은 마지막 한 가지만 필요합니다. Spaced Out!에선 세 가지 모두.
+      시간의 찢어짐 개방기는 맵 어딘가에 미리 놓여 있는 건물이라 찾아서 가동해야 합니다. 보낸 복제체는 돌아오지 않으니 덜 아끼는 복제체를 태우세요.
+
+  - id: WINCONDITION_ARTIFACTS
+    en: "Cosmic Archaeology"
+    ko: "우주 고고학"
+    dlc: so
+    goal: "가공물 분석 스테이션 (Artifact Analysis Station)에서 서로 다른 가공물 연구"
+    steps:
+      - "서로 다른 육상 가공물 (Terrestrial Artifact) 10종 연구"
+      - "서로 다른 우주 가공물 (Space Artifact) 10종 연구"
+    tip: |
+      같은 종류를 두 번 연구해도 1종입니다. 육상 가공물은 각 소행성의 폐허·시설에서, 우주 가공물은 로켓에 가공물 수송 스테이션 (Artifact Transport Module)을 달고 우주 관심지점(POI)에서 가져옵니다.
+
+  - id: WINCONDITION_GEOPLANT
+    en: "Full Steam Ahead"
+    ko: "전폭적인 추진"
+    dlc: frosty
+    where: "세레스 (Ceres) / 세레스 마이너 (Ceres Minor) 시작 행성에서만"
+    goal: "전력 명령 (Power Imperative): 지열 발전소 복구"
+    steps:
+      - "지열 발전소 시설 발견하기"
+      - "지열 히트 펌프 (Geothermal Heat Pump) 배관 다시 연결하기"
+      - "지열 히트 펌프에서 지열 벤트 (Geo Vent)로 액체를 보내 지열 벤트 활성화"
+      - "막힌 지열 벤트를 뚫어 발전소 효율 최대로"
+    tip: |
+      다른 시작 행성에서는 이 명령이 아예 나오지 않습니다. 위키 기준.
+
+  - id: ASTEROID_DESTROYED
+    en: "Blast Line of Defense"
+    ko: "폭발 방어선"
+    dlc: prehistoric
+    where: "렐리카 (Relica) / 렐리카 마이너 (Relica Minor) 시작 행성에서만"
+    goal: "방어 명령 (Defense Imperative): 소행성 데몰리어 (Demolior)가 도착하기 전에 파괴"
+    steps:
+      - "데몰리어 소행성 폭파 (게임 진행 표시: 0/1000)"
+    tip: |
+      데몰리어 충돌까지 남은 주기는 게임 설정 "데몰리어 충돌 (Demolior Impact)"로 정합니다. 스피드런 기록은 사이클 28 ([스피드런 페이지](/oni/guide/speedrun/) 참고).
+      파괴하면 아래 **더 랩: 생명은 방법을 찾았다** 는 같은 콜로니에서 못 땁니다(충돌해야 하므로).
+
+  - id: MINNOW_RECRUITED
+    en: "Finding Minnow"
+    steam: "Better Together"
+    ko: "피라미 찾기"
+    dlc: aquatic
+    where: "마리네아 (Marinea) 계열 시작 행성 (위키 기준)"
+    goal: "우주에 하나뿐인 프리다이버 복제체 \"피라미 (Minnow)\"를 콜로니로 영입"
+    steps:
+      - "암초 생물군계 (Reef Biome)의 알 수 없는 복제체 (Unknown Duplicant)에게 진주 (Pearl) 200 kg 배달"
+      - "켈프 숲 생물군계 (Kelp Forest Biome)의 생존자에게 스시 롤 (Sushi Roll) 36,000 kcal (10 kg) 배달"
+      - "심해 생물군계 (Abyss Biome)의 생존자에게 캐비아 (Caviar) 10 kg 배달"
+    tip: |
+      맵에 관심지점(POI) 3곳이 있고, 한 곳을 채우면 생존자가 다음 곳으로 헤엄쳐 갑니다. 세 번째까지 채우면 영입되고 어람쥐 (Merpip)와 기념품도 줍니다. 각 POI의 **배달 메뉴**에서 "배달 활성화"를 켜야 복제체가 나릅니다.
+      세 번째 배달: 게임 업적 화면·완료 창 문구는 **오징어 먹물 (Squid Ink)** 로 나오지만 실제로 받는 건 **캐비아** 입니다. Klei 버그 신고로 확인된 문구 오류 ([Klei 포럼](https://forums.kleientertainment.com/klei-bug-tracker/oni_beta/survivor-recruitment-quest-wants-caviar-achievement-and-completion-window-say-squid-ink-r52972/)). 수량은 위키 기준이고, 게임 배달 메뉴의 숫자가 최종입니다.
+
+# ───────────── 이니셔티브 (Initiatives): 작은 목표. 주제별로 나눔 ─────────────
+themes:
+  - id: survive
+    title: "생존·인구"
+    items:
+      - id: SURVIVE_HUNDRED_CYCLES
+        en: "Turn of the Century"
+        ko: "세기의 전환"
+        dlc: base
+        goal: "복제체가 최소 1명 살아 있는 채로 100주기 도달"
+      - id: SURVIVE_ONE_YEAR
+        en: "One Year, to be Exact"
+        ko: "정확하게 일 년"
+        dlc: base
+        goal: "한 콜로니로 365.25주기 도달"
+      - id: TWENTY_DUPES
+        en: "No Place Like Clone"
+        ko: "클론의 집"
+        dlc: base
+        goal: "콜로니에 복제체 20명 이상이 동시에 살아 있기"
+
+  - id: food
+    title: "식량"
+    items:
+      - id: COOKED_FOOD
+        en: "It's Not Raw"
+        ko: "날것이 아닙니다"
+        dlc: base
+        goal: "전기 그릴 (Electric Grill) 또는 가스레인지 (Gas Range)에서 만든 음식을 복제체가 먹기"
+      - id: EAT_MEAT
+        en: "Carnivore"
+        ko: "육식 동물"
+        dlc: base
+        goal: "100주기가 끝나기 전에 복제체들이 크리터 고기 요리 400,000 kcal 먹기"
+        fail: "101주기가 되면 이 콜로니에선 실패"
+        tip: |
+          고기가 들어간 음식은 모두 셉니다: 고기 (Meat), 물고기 토막 (Fish Fillet), 칼라마리 (Calamari), 바베큐 (Barbeque) 등 날고기·익힌 고기·고기 들어간 요리 전부(위키 목록).
+          **안 세는 것**: 생알 (Raw Egg), 식물 고기 (Plant Meat), 오믈렛 (Omelette).
+          익힌 요리가 날고기보다 kcal이 크니 요리해서 먹이는 게 유리합니다. 폭식(스트레스 반응)으로 먹은 것도 셉니다.
+      - id: NO_PLANTERBOX
+        en: "Locavore"
+        ko: "로커보어"
+        dlc: base
+        goal: "재배 박스 (Planter Box)·재배 타일 (Farm Tile)·수경재배장 (Hydroponic Farm)에 씨를 하나도 심지 않고 400,000 kcal 먹기"
+        fail: "세 건물 중 하나에라도 씨를 심으면 실패"
+        tip: "야생 식물 수확, 크리터 고기·알, 프린팅팟 음식만으로 먹입니다. 기간 제한은 없습니다."
+
+  - id: living
+    title: "생활·방"
+    items:
+      - id: BASIC_COMFORTS
+        en: "Bed and Bath"
+        steam: "One Bed One Bath"
+        ko: "침대와 목욕"
+        dlc: base
+        goal: "화장실(변기) 1개 이상 + 모든 복제체마다 침대 1개"
+      - id: PLUMBED_WASHROOMS
+        en: "Royal Flush"
+        ko: "왕의 물 내림"
+        dlc: base
+        goal: "콜로니의 뒷간 (Outhouse)·세면기 (Wash Basin)를 모두 화장실 (Lavatory)·싱크대 (Sink)로 교체"
+        tip: "뒷간·세면기가 **하나라도 남아 있으면** 안 됩니다."
+      - id: BUILD_NATURE_RESERVES
+        en: "Some Reservations"
+        ko: "약간의 보류"
+        dlc: base
+        goal: "자연 보호구역 (Nature Reserve) 방 4개 만들기"
+      - id: VARIETY_OF_ROOMS
+        en: "Get a Room"
+        ko: "방 잡아라"
+        dlc: base
+        goal: "한 콜로니에 아래 방 8종을 하나씩"
+        steps:
+          - "자연 보호구역 (Nature Reserve)"
+          - "병원 (Hospital)"
+          - "오락실 (Recreation Room)"
+          - "큰 회관 (Great Hall)"
+          - "침실: 호화 막사 (Luxury Barracks, 예전 영문 이름 Bedroom)"
+          - "세척실 (Washroom)"
+          - "온실 (Greenhouse)"
+          - "외양간 (Stable)"
+        tip: "하위 방(막사, 식당, 변소, 공원)은 안 셉니다. 침실 칸은 편안한 침대 (Comfy Bed)를 둔 **호화 막사** 하나를 만들어 두는 게 확실합니다."
+      - id: EQUIP_EIGHT_DUPES
+        en: "And Nowhere to Go"
+        ko: "그리고 갈 곳이 없다"
+        dlc: base
+        goal: "복제체 8명이 동시에 기본 옷이 아닌 옷 입기"
+        tip: "직물 직조기 (Textile Loom)로 옷을 만들어 입힙니다."
+      - id: MASTERPIECE_PAINTING
+        en: "Art Underground"
+        ko: "지하 예술"
+        dlc: base
+        goal: "걸작 (Masterworks) 스킬을 가진 복제체가 걸작 품질의 그림 그리기"
+      - id: CURED_DISEASE
+        en: "They Got Better"
+        ko: "나아지다"
+        dlc: base
+        goal: "아픈 복제체의 질병 치료하기"
+
+  - id: critter
+    title: "크리터"
+    items:
+      - id: TAME_GASSYMOO
+        en: "Moovin' On Up"
+        ko: "둥실둥실 뜬다"
+        dlc: base
+        goal: "가스질 음메 (Gassy Moo)를 찾아 길들이기"
+      - id: TAME_BASIC_CRITTERS
+        en: "Critter Whisperer"
+        ko: "크리터 위스퍼러"
+        dlc: base
+        goal: "모든 기본 크리터 종을 하나씩 찾아 길들이기 (기본 이형태만)"
+        steps:
+          - "기끌이 (Drecko), 주둥가리 (Hatch), 빛벌레 (Shine Bug), 굴착들쥐 (Shove Vole), 미끌이 (Slickster)"
+          - "드럽치 (Pacu), 헐떡이 (Puft), 가스질 음메 (Gassy Moo), 쑤심딱지 (Pokeshell), 잎람쥐 (Pip)"
+        tip: "위키 목록 10종. 변이(이형태, 예: 매끄러운 주둥가리)는 안 셉니다."
+      - id: HATCH_A_CRITTER
+        en: "Good Egg"
+        ko: "좋은 알"
+        dlc: base
+        goal: "알에서 새 크리터 이형태(변이) 부화시키기"
+      - id: HATCH_REFINEMENT
+        en: "Down the Hatch"
+        ko: "아가리 벌리고"
+        dlc: base
+        goal: "매끄러운 주둥가리 (Smooth Hatch)를 키워 정제 금속 10 t 생산"
+        tip: "매끄러운 주둥가리가 금속 광석을 먹고 정제 금속을 배설합니다. 누적 10 t."
+
+  - id: explore
+    title: "탐험"
+    items:
+      - id: BUILD_OUTSIDE_BIOME
+        en: "Outdoor Renovations"
+        ko: "야외 개척"
+        dlc: base
+        goal: "처음 시작한 생물군계 밖에 건물 하나 짓기"
+      - id: EXPLORE_OIL_BIOME
+        en: "Slick"
+        ko: "미끄러움"
+        dlc: base
+        goal: "석유 생물군계에 처음 들어가기"
+      - id: CLEAR_FOW
+        en: "Pulling Back The Veil"
+        ko: "베일을 벗기다"
+        dlc: base
+        goal: "시작 생물군계 밖을 탐험해 맵의 80% 드러내기"
+      - id: INSPECT_POI
+        en: "Ghosts of Gravitas"
+        ko: "그라비타스의 유령"
+        dlc: base
+        goal: "시설 폐허를 조사해 데이터베이스 항목 하나 복구"
+
+  - id: tech
+    title: "기술·설비"
+    items:
+      - id: AUTOMATE_A_BUILDING
+        en: "Red Light, Green Light"
+        ko: "적색등, 녹색등"
+        dlc: base
+        goal: "자동화 탭의 센서나 스위치로 건물 하나 자동화"
+      - id: BASIC_PUMPING
+        en: "Oxygen Not Occluded"
+        ko: "산소 막지 않음"
+        dlc: base
+        goal: "기체 벤트 (Gas Vent)로 산소 1,000 kg 내보내기 (누적)"
+      - id: COMPLETED_SKILL_BRANCH
+        en: "To Pay the Bills"
+        ko: "청구서 지불"
+        dlc: base
+        goal: "복제체 한 명의 스킬 포인트로 스킬 트리 한 줄기를 끝까지 배우기"
+      - id: COMPLETED_RESEARCH
+        en: "Honorary Doctorate"
+        ko: "명예 박사"
+        dlc: base
+        goal: "연구 트리의 모든 항목 잠금해제"
+      - id: REACH_SPACE_ANY_DESTINATION
+        en: "Space Race"
+        ko: "우주 레이스"
+        dlc: base
+        goal: "첫 로켓을 우주로 발사"
+      - id: TUBE_TRAVEL_DISTANCE
+        en: "Totally Tubular"
+        ko: "완전 관통"
+        dlc: base
+        goal: "복제체들이 수송 튜브 (Transit Tube)로 10,000 m 이동 (누적)"
+      - id: GENERATOR_TUNEUP
+        en: "Finely Tuned Machine"
+        steam: "Tune Up For What?"
+        ko: "미세 조정된 기계"
+        dlc: base
+        goal: "발전기 튠업 100회 (누적)"
+        tip: "전력제어스테이션 (Power Control Station)이 있는 발전소 (Power Plant) 방에서, 전기 엔지니어링 (Electrical Engineering) 스킬 복제체가 마이크로칩 (Microchip)으로 발전기를 튠업합니다."
+      - id: CLEAN_ENERGY
+        en: "Super Sustainable"
+        ko: "초지속가능성"
+        dlc: base
+        goal: "석탄·천연가스·석유·목재 발전기를 쓰지 않고 전력 240,000 kJ 생산"
+        fail: "석탄 발전기 (Coal Generator), 천연가스 발전기 (Natural Gas Generator), 석유 발전기 (Petroleum Generator), 목재 버너 (Wood Burner)를 쓰면 실패. 위키는 이탄 연소기 (Peat Burner)도 포함"
+        tip: "수동 발전기 (Manual Generator), 수소 발전기 (Hydrogen Generator), 솔라 패널 (Solar Panel), 증기 터빈 (Steam Turbine) 등으로 누적 240,000 kJ을 만들면 됩니다. 양이 많습니다: 800 W 수소 발전기 1대가 쉬지 않고 돌면 1주기(600초)에 480 kJ, 500주기 분량. 여러 대로 나눠 내야 현실적입니다."
+      - id: SIXKELVIN_BUILDING
+        en: "Not 0K, But Pretty Cool"
+        ko: "0K하지 않지만 꽤 쿨함"
+        dlc: base
+        goal: "건물 하나의 온도를 6 K (−267.15 °C)까지 낮추기"
+        tip: "위키에 따르면 **세이브를 불러온 직후에만** 판정합니다. 6 K까지 식힌 뒤 저장하고 다시 불러오세요."
+      - id: BUNKER_DOOR_DEFENSE
+        en: "Immovable Object"
+        ko: "움직일 수 없는 물체"
+        dlc: base
+        goal: "벙커 문 (Bunker Door)으로 유성이 기지를 치는 것을 막기"
+      - id: IDLE_DUPLICANTS
+        en: "Easy Livin'"
+        ko: "쉬운 삶"
+        dlc: base
+        goal: "5주기 동안 자동정리기 (Auto-Sweeper)가 복제체보다 기계에 더 많이 배달"
+        tip: "주기마다 \"자동정리기 배달 수 > 복제체 배달 수\"를 판정합니다(진행 표시: 자동정리기가 이긴 주기 수 / 5)."
+      - id: EXOSUIT_CYCLES
+        en: "Job Suitability"
+        ko: "직업 적합성"
+        dlc: base
+        goal: "10주기 연속으로, 모든 복제체가 매 주기 특수복을 입은 채 일을 1개 이상 완료"
+        tip: "한 명이라도 한 주기에 특수복 작업을 안 하면 0부터 다시. 복제체 수가 적을 때 하는 게 쉽습니다."
+
+  - id: so
+    title: "Spaced Out! 전용"
+    dlc: so
+    items:
+      - id: FIRST_TELEPORT
+        en: "First Teleport of Call"
+        ko: "첫 번째 텔레포트의 부름"
+        dlc: so
+        goal: "복제체를 다른 세계로 텔레포트하고, 그곳에서 냉동된 친구(복제체) 해동하기"
+      - id: SOFT_LAUNCH
+        en: "Soft Launch"
+        ko: "소프트 런치"
+        dlc: so
+        goal: "텔레포터가 없는 세계에 로켓 플랫폼 (Rocket Platform) 짓기"
+      - id: LANDED_ON_ALL_WORLDS
+        en: "Cluster Conquest"
+        ko: "클러스터 정복"
+        dlc: so
+        goal: "클러스터의 모든 세계에 복제체나 로버 (Rover) 착륙시키기"
+      - id: GMO_OK
+        en: "GMO A-OK"
+        ko: "GMO는 다 좋아"
+        dlc: so
+        goal: "돌연변이가 생기는 모든 식물의 씨를 하나 이상 분석"
+        steps:
+          - "골무갈대 (Thimble Reed), 끼니나무 (Mealwood), 가스풀 (Gas Grass), 어스름갓 (Dusk Cap), 센털꽃 (Bristle Blossom)"
+          - "뿌림 소금덩굴 (Dasha Saltvine), 물이파리 (Waterweed), 꼬집후추풀 (Pincha Pepperplant), 수렁박 (Bog Bucket)"
+          - "아물나리 (Balm Lily), 벵이과실 (Grubfruit) 식물, 진눈깨비밀 (Sleet Wheat), 오물오물 싹 (Nosh Sprout)"
+        tip: "위키 목록 13종. 방사선을 쬔 식물에서 나온 돌연변이 씨를 식물 분석기 (Botanical Analyzer)로 분석합니다."
+      - id: MINE_THE_GAP
+        en: "Mine the Gap"
+        ko: "갭 채굴"
+        dlc: so
+        goal: "우주 관심지점(POI)에서 1,000,000 kg 채굴 (누적)"
+      - id: RADICAL_TRIP
+        en: "Radical Trip"
+        ko: "래드 여행"
+        dlc: so
+        goal: "래드볼트 (Radbolts)가 누적 10 km 이동"
+      - id: SWEETER_THAN_HONEY
+        en: "Sweeter Than Honey"
+        ko: "꿀보다 달콤함"
+        dlc: so
+        goal: "벌타 (Beeta)에게 쏘이지 않고 벌타 통 (Beeta Hive)에서 우라늄 추출"
+      - id: SURVIVE_IN_A_ROCKET
+        en: "Morale High Ground"
+        ko: "사기의 고지"
+        dlc: so
+        goal: "한 로켓에 탄 복제체 전원이 사기 25 이상으로 우주에서 10주기 연속 생존"
+        tip: "매 주기 끝에 로켓 안 모든 복제체의 사기가 25 이상이어야 합니다."
+      - id: REACTOR_USAGE
+        en: "That's Rad!"
+        ko: "그것이 래드!"
+        dlc: so
+        goal: "연구용 반응로 (Research Reactor)를 최대 용량으로 5주기 가동"
+
+  - id: dlc
+    title: "다른 DLC"
+    items:
+      - id: EFFICIENT_DATAMINING
+        en: "Data Driven"
+        ko: "데이터 기반"
+        dlc: bionic
+        goal: "최대 효율로 돌아가는 데이터 마이너 (Data Miner)로 데이터 뱅크 (Data Bank) 만들기"
+        tip: "데이터 마이너는 건물이 차가울수록 빠릅니다. 생산 효율은 60%~533%이고, 상한 533%는 건물 온도 −263.15 °C (10 K) 이하에서 나옵니다 (위키 Data Miner). 업적의 \"최대 효율\"이 이 상한으로 보이니, 거의 절대영도까지 식혀야 합니다."
+      - id: ALL_THE_CIRCUITS
+        en: "Most Valuable Bionic"
+        ko: "가장 가치 있는 바이오닉"
+        dlc: bionic
+        goal: "바이오닉 복제체 (Bionic Duplicant) 한 명에게 부스터 8개 설치"
+      - id: ASTEROID_SURVIVED
+        en: "The Lab: Life Found A Way"
+        ko: "더 랩: 생명은 방법을 찾았다"
+        dlc: prehistoric
+        where: "렐리카 (Relica) 계열 시작 행성"
+        goal: "데몰리어 (Demolior)가 콜로니(렐릭AAAAAAAGHH)에 충돌한 뒤 100주기 살아남기"
+        tip: "데몰리어를 **파괴하면 못 땁니다**(명령 \"폭발 방어선\"과 같은 판에서 둘 다는 불가). 충돌 뒤의 환경에서 100주기를 버티는 업적입니다."

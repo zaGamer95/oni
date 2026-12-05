@@ -29,11 +29,22 @@
     <nav class="top-tabs" aria-label="구역">
       <a href="{{ '/' | relative_url }}" {% if section == "guide" %}class="on" aria-current="true"{% endif %}>가이드</a>
       <a href="{{ '/guide/case/' | relative_url }}" {% if section == "case" %}class="on" aria-current="true"{% endif %}>사례</a>
+      <a href="{{ '/achievements/' | relative_url }}" {% if section == "achieve" %}class="on" aria-current="true"{% endif %}>스팀 업적</a>
     </nav>
     <div class="ver-slot">{% include version-badge.html %}</div>
   </header>
 
   <div class="shell">
+    {% if section == "achieve" %}
+    <nav class="sidebar" aria-label="스팀 업적 분류">
+      <div class="panel-title">업적 분류</div>
+      <ul>
+        {% for t in page.toc %}<li><a href="#{{ t.id }}"><span class="num">{{ forloop.index }}</span>{{ t.title }}</a></li>
+        {% endfor %}
+      </ul>
+      <div class="sidebar-note">게임 안 콜로니 요약 화면의 진행 표시가 최종 정답입니다.</div>
+    </nav>
+    {% else %}
     <nav class="sidebar" aria-label="{% if section == 'case' %}사례{% else %}가이드{% endif %} 목차">
       <div class="panel-title">{% if section == "case" %}사례 목차{% else %}가이드 목차{% endif %}</div>
       <ul>
@@ -60,6 +71,7 @@
         수치는 게임 패치에 따라 바뀔 수 있어요. 게임 안 툴팁이 항상 최종 정답입니다.
       </div>
     </nav>
+    {% endif %}
 
     <main class="content">
       {% if page.url != "/" %}
